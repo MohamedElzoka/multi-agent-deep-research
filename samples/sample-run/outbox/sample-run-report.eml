@@ -1,0 +1,175 @@
+Subject: Research report: How do LangGraph and CrewAI differ for orchestrating
+ multi-agent systems
+From: research-agent@example.com
+To: mohamedaymanzoka6@gmail.com
+Date: Sun, 27 Dec 2026 17:07:33 +0200
+Message-ID: <179838405338.1454.4664697111377952108@deep-research.local>
+X-Research-Run: sample-run
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1865963138577039466=="
+
+--===============1865963138577039466==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Research report attached. The markdown body follows.
+
+# How do LangGraph and CrewAI differ for orchestrating multi-agent systems
+
+## Summary
+
+This report answers the question "How do LangGraph and CrewAI differ for orch=
+estrating multi-agent systems?" from 9 unique sources collected by 3 search t=
+asks, after removing 5 duplicate result(s). Each finding below is an extract =
+from the page it cites, so the wording is the source's, not a paraphrase.
+
+## Findings
+
+### T1 - LangGraph orchestrating multi agent systems
+
+- "LangGraph enables granular control over the agent's thought process, which=
+ has empowered us to make data-driven and deliberate decisions to meet the di=
+verse needs of our guests.=E2=80=9D =E2=80=9CAs Ally advances its exploration=
+ of Generative AI, our tech labs is excited by..." [S1]
+- "For a comparison of the open source stack, see Frameworks, runtimes, and h=
+arnesses skill helps your coding agent choose between Deep Agents, LangGraph,=
+ and LangChain and use their current APIs." [S2]
+- "If you're looking to quickly build agents, check out =E2=80=94 a higher-le=
+vel package built on LangGraph for agents that can plan, use subagents, and l=
+everage file systems for complex tasks." [S3]
+
+### T2 - CrewAI orchestrating multi agent systems
+
+- "Learn CrewAI through our comprehensive courses: Multi AI Agent Systems wit=
+h CrewAI - Master the fundamentals of multi-agent systems Practical Multi AI =
+Agents and Advanced Use Cases - Deep dive into advanced implementations CrewA=
+I offers two powerful..." [S7]
+- "CrewAI is built in the open to make multi-agent systems available to all."=
+ [S8]
+
+## Evidence and sources
+
+- [S1] LangGraph: Agent Orchestration Framework for Reliable AI Agents - <htt=
+ps://www.langchain.com/langgraph>
+- [S2] LangGraph overview - Docs by LangChain - <https://docs.langchain.com/o=
+ss/python/langgraph/overview>
+- [S3] GitHub - langchain-ai/langgraph: Build resilient agents. =C2=B7 GitHub=
+ - <https://github.com/langchain-ai/langgraph>
+- [S4] What is LangGraph - GeeksforGeeks - <https://www.geeksforgeeks.org/mac=
+hine-learning/what-is-langgraph/> (page not fetched: not_fetched)
+- [S5] LangGraph AI Agent Framework for Production Applications - <https://ww=
+w.langchain.com/built-with-langgraph> (page not fetched: not_fetched)
+- [S6] CrewAI for Agents =E2=80=94 Build CrewAI with your AI coding agent - <=
+https://ai.crewai.com/>
+- [S7] GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing, a=
+utonomous AI agents. By fostering collaborative intelligence, CrewAI empowers=
+ agents to work together seamlessly, tackling complex - <https://github.com/c=
+rewAIInc/crewAI>
+- [S8] The open source, multi-agent platform | CrewAI - <https://crewai.com/o=
+pen-source>
+- [S9] CrewAI Documentation - <https://docs.crewai.com/> (page not fetched: n=
+ot_fetched)
+
+## Limitations
+
+- No language model was configured for this run (LLM_PROVIDER=3Doffline), so =
+the writer produced an extractive report instead of a synthesised one.
+- This report only covers what the search results exposed. It is not a system=
+atic review.
+
+## Conclusion
+
+The collected sources support the following, in their own words:
+
+- LangGraph enables granular control over the agent's thought process, which =
+has empowered us to make data-driven and deliberate decisions to meet the div=
+erse needs of our guests.=E2=80=9D =E2=80=9CAs Ally advances its exploration =
+of Generative AI, our tech labs is excited by... [S1]
+- Learn CrewAI through our comprehensive courses: Multi AI Agent Systems with=
+ CrewAI - Master the fundamentals of multi-agent systems Practical Multi AI A=
+gents and Advanced Use Cases - Deep dive into advanced implementations CrewAI=
+ offers two powerful... [S7]
+- For a comparison of the open source stack, see Frameworks, runtimes, and ha=
+rnesses skill helps your coding agent choose between Deep Agents, LangGraph, =
+and LangChain and use their current APIs. [S2]
+
+Where the sources are silent or disagree, this report does not settle the que=
+stion. The limitations above list what is missing.
+
+--===============1865963138577039466==
+Content-Type: text/markdown
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="sample-run-report.md"
+MIME-Version: 1.0
+
+IyBIb3cgZG8gTGFuZ0dyYXBoIGFuZCBDcmV3QUkgZGlmZmVyIGZvciBvcmNoZXN0cmF0aW5nIG11
+bHRpLWFnZW50IHN5c3RlbXMKCiMjIFN1bW1hcnkKClRoaXMgcmVwb3J0IGFuc3dlcnMgdGhlIHF1
+ZXN0aW9uICJIb3cgZG8gTGFuZ0dyYXBoIGFuZCBDcmV3QUkgZGlmZmVyIGZvciBvcmNoZXN0cmF0
+aW5nIG11bHRpLWFnZW50IHN5c3RlbXM/IiBmcm9tIDkgdW5pcXVlIHNvdXJjZXMgY29sbGVjdGVk
+IGJ5IDMgc2VhcmNoIHRhc2tzLCBhZnRlciByZW1vdmluZyA1IGR1cGxpY2F0ZSByZXN1bHQocyku
+IEVhY2ggZmluZGluZyBiZWxvdyBpcyBhbiBleHRyYWN0IGZyb20gdGhlIHBhZ2UgaXQgY2l0ZXMs
+IHNvIHRoZSB3b3JkaW5nIGlzIHRoZSBzb3VyY2Uncywgbm90IGEgcGFyYXBocmFzZS4KCiMjIEZp
+bmRpbmdzCgojIyMgVDEgLSBMYW5nR3JhcGggb3JjaGVzdHJhdGluZyBtdWx0aSBhZ2VudCBzeXN0
+ZW1zCgotICJMYW5nR3JhcGggZW5hYmxlcyBncmFudWxhciBjb250cm9sIG92ZXIgdGhlIGFnZW50
+J3MgdGhvdWdodCBwcm9jZXNzLCB3aGljaCBoYXMgZW1wb3dlcmVkIHVzIHRvIG1ha2UgZGF0YS1k
+cml2ZW4gYW5kIGRlbGliZXJhdGUgZGVjaXNpb25zIHRvIG1lZXQgdGhlIGRpdmVyc2UgbmVlZHMg
+b2Ygb3VyIGd1ZXN0cy7igJ0g4oCcQXMgQWxseSBhZHZhbmNlcyBpdHMgZXhwbG9yYXRpb24gb2Yg
+R2VuZXJhdGl2ZSBBSSwgb3VyIHRlY2ggbGFicyBpcyBleGNpdGVkIGJ5Li4uIiBbUzFdCi0gIkZv
+ciBhIGNvbXBhcmlzb24gb2YgdGhlIG9wZW4gc291cmNlIHN0YWNrLCBzZWUgRnJhbWV3b3Jrcywg
+cnVudGltZXMsIGFuZCBoYXJuZXNzZXMgc2tpbGwgaGVscHMgeW91ciBjb2RpbmcgYWdlbnQgY2hv
+b3NlIGJldHdlZW4gRGVlcCBBZ2VudHMsIExhbmdHcmFwaCwgYW5kIExhbmdDaGFpbiBhbmQgdXNl
+IHRoZWlyIGN1cnJlbnQgQVBJcy4iIFtTMl0KLSAiSWYgeW91J3JlIGxvb2tpbmcgdG8gcXVpY2ts
+eSBidWlsZCBhZ2VudHMsIGNoZWNrIG91dCDigJQgYSBoaWdoZXItbGV2ZWwgcGFja2FnZSBidWls
+dCBvbiBMYW5nR3JhcGggZm9yIGFnZW50cyB0aGF0IGNhbiBwbGFuLCB1c2Ugc3ViYWdlbnRzLCBh
+bmQgbGV2ZXJhZ2UgZmlsZSBzeXN0ZW1zIGZvciBjb21wbGV4IHRhc2tzLiIgW1MzXQoKIyMjIFQy
+IC0gQ3Jld0FJIG9yY2hlc3RyYXRpbmcgbXVsdGkgYWdlbnQgc3lzdGVtcwoKLSAiTGVhcm4gQ3Jl
+d0FJIHRocm91Z2ggb3VyIGNvbXByZWhlbnNpdmUgY291cnNlczogTXVsdGkgQUkgQWdlbnQgU3lz
+dGVtcyB3aXRoIENyZXdBSSAtIE1hc3RlciB0aGUgZnVuZGFtZW50YWxzIG9mIG11bHRpLWFnZW50
+IHN5c3RlbXMgUHJhY3RpY2FsIE11bHRpIEFJIEFnZW50cyBhbmQgQWR2YW5jZWQgVXNlIENhc2Vz
+IC0gRGVlcCBkaXZlIGludG8gYWR2YW5jZWQgaW1wbGVtZW50YXRpb25zIENyZXdBSSBvZmZlcnMg
+dHdvIHBvd2VyZnVsLi4uIiBbUzddCi0gIkNyZXdBSSBpcyBidWlsdCBpbiB0aGUgb3BlbiB0byBt
+YWtlIG11bHRpLWFnZW50IHN5c3RlbXMgYXZhaWxhYmxlIHRvIGFsbC4iIFtTOF0KCiMjIEV2aWRl
+bmNlIGFuZCBzb3VyY2VzCgotIFtTMV0gTGFuZ0dyYXBoOiBBZ2VudCBPcmNoZXN0cmF0aW9uIEZy
+YW1ld29yayBmb3IgUmVsaWFibGUgQUkgQWdlbnRzIC0gPGh0dHBzOi8vd3d3LmxhbmdjaGFpbi5j
+b20vbGFuZ2dyYXBoPgotIFtTMl0gTGFuZ0dyYXBoIG92ZXJ2aWV3IC0gRG9jcyBieSBMYW5nQ2hh
+aW4gLSA8aHR0cHM6Ly9kb2NzLmxhbmdjaGFpbi5jb20vb3NzL3B5dGhvbi9sYW5nZ3JhcGgvb3Zl
+cnZpZXc+Ci0gW1MzXSBHaXRIdWIgLSBsYW5nY2hhaW4tYWkvbGFuZ2dyYXBoOiBCdWlsZCByZXNp
+bGllbnQgYWdlbnRzLiDCtyBHaXRIdWIgLSA8aHR0cHM6Ly9naXRodWIuY29tL2xhbmdjaGFpbi1h
+aS9sYW5nZ3JhcGg+Ci0gW1M0XSBXaGF0IGlzIExhbmdHcmFwaCAtIEdlZWtzZm9yR2Vla3MgLSA8
+aHR0cHM6Ly93d3cuZ2Vla3Nmb3JnZWVrcy5vcmcvbWFjaGluZS1sZWFybmluZy93aGF0LWlzLWxh
+bmdncmFwaC8+IChwYWdlIG5vdCBmZXRjaGVkOiBub3RfZmV0Y2hlZCkKLSBbUzVdIExhbmdHcmFw
+aCBBSSBBZ2VudCBGcmFtZXdvcmsgZm9yIFByb2R1Y3Rpb24gQXBwbGljYXRpb25zIC0gPGh0dHBz
+Oi8vd3d3LmxhbmdjaGFpbi5jb20vYnVpbHQtd2l0aC1sYW5nZ3JhcGg+IChwYWdlIG5vdCBmZXRj
+aGVkOiBub3RfZmV0Y2hlZCkKLSBbUzZdIENyZXdBSSBmb3IgQWdlbnRzIOKAlCBCdWlsZCBDcmV3
+QUkgd2l0aCB5b3VyIEFJIGNvZGluZyBhZ2VudCAtIDxodHRwczovL2FpLmNyZXdhaS5jb20vPgot
+IFtTN10gR2l0SHViIC0gY3Jld0FJSW5jL2NyZXdBSTogRnJhbWV3b3JrIGZvciBvcmNoZXN0cmF0
+aW5nIHJvbGUtcGxheWluZywgYXV0b25vbW91cyBBSSBhZ2VudHMuIEJ5IGZvc3RlcmluZyBjb2xs
+YWJvcmF0aXZlIGludGVsbGlnZW5jZSwgQ3Jld0FJIGVtcG93ZXJzIGFnZW50cyB0byB3b3JrIHRv
+Z2V0aGVyIHNlYW1sZXNzbHksIHRhY2tsaW5nIGNvbXBsZXggLSA8aHR0cHM6Ly9naXRodWIuY29t
+L2NyZXdBSUluYy9jcmV3QUk+Ci0gW1M4XSBUaGUgb3BlbiBzb3VyY2UsIG11bHRpLWFnZW50IHBs
+YXRmb3JtIHwgQ3Jld0FJIC0gPGh0dHBzOi8vY3Jld2FpLmNvbS9vcGVuLXNvdXJjZT4KLSBbUzld
+IENyZXdBSSBEb2N1bWVudGF0aW9uIC0gPGh0dHBzOi8vZG9jcy5jcmV3YWkuY29tLz4gKHBhZ2Ug
+bm90IGZldGNoZWQ6IG5vdF9mZXRjaGVkKQoKIyMgTGltaXRhdGlvbnMKCi0gTm8gbGFuZ3VhZ2Ug
+bW9kZWwgd2FzIGNvbmZpZ3VyZWQgZm9yIHRoaXMgcnVuIChMTE1fUFJPVklERVI9b2ZmbGluZSks
+IHNvIHRoZSB3cml0ZXIgcHJvZHVjZWQgYW4gZXh0cmFjdGl2ZSByZXBvcnQgaW5zdGVhZCBvZiBh
+IHN5bnRoZXNpc2VkIG9uZS4KLSBUaGlzIHJlcG9ydCBvbmx5IGNvdmVycyB3aGF0IHRoZSBzZWFy
+Y2ggcmVzdWx0cyBleHBvc2VkLiBJdCBpcyBub3QgYSBzeXN0ZW1hdGljIHJldmlldy4KCiMjIENv
+bmNsdXNpb24KClRoZSBjb2xsZWN0ZWQgc291cmNlcyBzdXBwb3J0IHRoZSBmb2xsb3dpbmcsIGlu
+IHRoZWlyIG93biB3b3JkczoKCi0gTGFuZ0dyYXBoIGVuYWJsZXMgZ3JhbnVsYXIgY29udHJvbCBv
+dmVyIHRoZSBhZ2VudCdzIHRob3VnaHQgcHJvY2Vzcywgd2hpY2ggaGFzIGVtcG93ZXJlZCB1cyB0
+byBtYWtlIGRhdGEtZHJpdmVuIGFuZCBkZWxpYmVyYXRlIGRlY2lzaW9ucyB0byBtZWV0IHRoZSBk
+aXZlcnNlIG5lZWRzIG9mIG91ciBndWVzdHMu4oCdIOKAnEFzIEFsbHkgYWR2YW5jZXMgaXRzIGV4
+cGxvcmF0aW9uIG9mIEdlbmVyYXRpdmUgQUksIG91ciB0ZWNoIGxhYnMgaXMgZXhjaXRlZCBieS4u
+LiBbUzFdCi0gTGVhcm4gQ3Jld0FJIHRocm91Z2ggb3VyIGNvbXByZWhlbnNpdmUgY291cnNlczog
+TXVsdGkgQUkgQWdlbnQgU3lzdGVtcyB3aXRoIENyZXdBSSAtIE1hc3RlciB0aGUgZnVuZGFtZW50
+YWxzIG9mIG11bHRpLWFnZW50IHN5c3RlbXMgUHJhY3RpY2FsIE11bHRpIEFJIEFnZW50cyBhbmQg
+QWR2YW5jZWQgVXNlIENhc2VzIC0gRGVlcCBkaXZlIGludG8gYWR2YW5jZWQgaW1wbGVtZW50YXRp
+b25zIENyZXdBSSBvZmZlcnMgdHdvIHBvd2VyZnVsLi4uIFtTN10KLSBGb3IgYSBjb21wYXJpc29u
+IG9mIHRoZSBvcGVuIHNvdXJjZSBzdGFjaywgc2VlIEZyYW1ld29ya3MsIHJ1bnRpbWVzLCBhbmQg
+aGFybmVzc2VzIHNraWxsIGhlbHBzIHlvdXIgY29kaW5nIGFnZW50IGNob29zZSBiZXR3ZWVuIERl
+ZXAgQWdlbnRzLCBMYW5nR3JhcGgsIGFuZCBMYW5nQ2hhaW4gYW5kIHVzZSB0aGVpciBjdXJyZW50
+IEFQSXMuIFtTMl0KCldoZXJlIHRoZSBzb3VyY2VzIGFyZSBzaWxlbnQgb3IgZGlzYWdyZWUsIHRo
+aXMgcmVwb3J0IGRvZXMgbm90IHNldHRsZSB0aGUgcXVlc3Rpb24uIFRoZSBsaW1pdGF0aW9ucyBh
+Ym92ZSBsaXN0IHdoYXQgaXMgbWlzc2luZy4K
+
+--===============1865963138577039466==--
