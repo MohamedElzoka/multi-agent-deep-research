@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Run {{ run_id }}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Run {{ run_id }}</h1>
+    <p class="muted" id="question">{{ question }}</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="stage-line">
+        <span class="stage" data-stage="planning">plan</span>
+        <span class="stage" data-stage="searching">parallel search</span>
+        <span class="stage" data-stage="writing">write</span>
+        <span class="stage" data-stage="delivering">email</span>
+        <span class="stage" data-stage="done">done</span>
+        <span class="muted" id="elapsed"></span>
+      </div>
+      <p id="status-line" class="muted">Starting…</p>
+    </section>
+
+    <section class="panel">
+      <h2>Search tasks</h2>
+      <table id="tasks">
+        <thead><tr><th>task</th><th>query</th><th>status</th><th>sources</th><th>findings</th><th>time</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="panel" id="report-panel" hidden>
+      <h2>Report</h2>
+      <p class="muted small">
+        <a id="report-link" href="#">open the raw markdown</a> ·
+        <a id="trace-link" href="#">open the trace</a>
+      </p>
+      <pre id="report"></pre>
+    </section>
+
+    <section class="panel" id="delivery-panel" hidden>
+      <h2>Delivery</h2>
+      <p id="delivery-status"></p>
+      <p class="muted" id="delivery-detail"></p>
+    </section>
+  </main>
+
+  <script>
+    const runId = "{{ run_id }}";
+    const order = ["planning", "searching", "writing", "delivering", "done"];
+
+    function renderTasks(tasks) {
+      const body = document.querySelector("#tasks tbody");
+      body.innerHTML = "";
+      for (const task of tasks || []) {
+        const row = document.createElement("tr");
+        row.innerHTML = `<td>${task.id}</td><td>${task.question}</td>
+          <td class="st-${task.status}">${task.status}</td>
+          <td class="num">${task.sources ?? ""}</td>
+          <td class="num">${task.findings ?? ""}</td>
+          <td class="num">${task.duration_ms ? Math.round(task.duration_ms) + " ms" : ""}</td>`;
+        body.appendChild(row);
+      }
+    }
+
+    function renderStages(current, failed) {
+      const reached = order.indexOf(current);
+      document.querySelectorAll(".stage").forEach((el) => {
+        const index = order.indexOf(el.dataset.stage);
+        el.classList.toggle("done", reached > index || current === "done");
+        el.classList.toggle("active", reached === index && current !== "done");
+        el.classList.toggle("failed", Boolean(failed) && reached === index);
+      });
+    }
+
+    async function poll() {
+      let data;
+      try {
+        const response = await fetch(`/api/runs/${runId}`);
+        data = await response.json();
+      } catch (error) {
+        setTimeout(poll, 2000);
+        return;
+      }
+      renderStages(data.stage, data.status === "error");
+      document.querySelector("#status-line").textContent =
+        data.status === "error" ? `Failed: ${data.error || "unknown error"}` :
+        data.status === "done" ? "Finished." : `Working: ${data.stage}…`;
+      if (data.elapsed_s) document.querySelector("#elapsed").textContent = `${data.elapsed_s}s`;
+      renderTasks(data.tasks);
+
+      if (data.report_markdown) {
+        document.querySelector("#report-panel").hidden = false;
+        document.querySelector("#report").textContent = data.report_markdown;
+        document.querySelector("#report-link").href = `/runs/${runId}/report`;
+        document.querySelector("#trace-link").href = `/runs/${runId}/trace`;
+      }
+      if (data.delivery) {
+        const panel = document.querySelector("#delivery-panel");
+        panel.hidden = false;
+        document.querySelector("#delivery-status").textContent =
+          `status: ${data.delivery.status} (mode: ${data.delivery.mode})`;
+        document.querySelector("#delivery-detail").textContent = data.delivery.detail || "";
+      }
+      if (data.status !== "done" && data.status !== "error") {
+        setTimeout(poll, 1500);
+      } else if (data.report_markdown) {
+        document.querySelector("#trace-link").href = `/runs/${runId}/trace`;
+      }
+    }
+
+    poll();
+  </script>
+</body>
+</html>

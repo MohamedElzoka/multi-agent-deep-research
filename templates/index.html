@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Multi-agent deep research</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Multi-agent deep research</h1>
+    <p class="muted">Planner, parallel search agents, evidence aggregation, writer, email step. Every run keeps one trace.</p>
+  </header>
+
+  <main>
+    <form method="post" action="/research" class="panel">
+      <label for="question">Research question</label>
+      <textarea id="question" name="question" rows="3" required
+        placeholder="e.g. How are multi-agent frameworks used in production RAG systems in 2025?"></textarea>
+
+      <div class="row">
+        <div>
+          <label for="scope">Scope (optional)</label>
+          <input id="scope" name="scope" placeholder="e.g. open-source tools only">
+        </div>
+        <div>
+          <label for="audience">Audience (optional)</label>
+          <input id="audience" name="audience" placeholder="e.g. engineering manager">
+        </div>
+        <div>
+          <label for="date_range">Date range (optional)</label>
+          <input id="date_range" name="date_range" placeholder="e.g. last 18 months">
+        </div>
+        <div>
+          <label for="recipient">Send the report to (optional)</label>
+          <input id="recipient" name="recipient" value="{{ default_recipient }}" placeholder="you@example.com">
+        </div>
+      </div>
+
+      <button type="submit">Start research</button>
+
+      <p class="muted small">
+        Agents: {{ config.llm_provider }} ({{ config.llm_model }}) ·
+        search: {{ config.search_backend }} ·
+        email: {{ config.email_mode }} ·
+        up to {{ config.max_tasks }} tasks
+      </p>
+    </form>
+
+    <section>
+      <h2>Recent runs</h2>
+      {% if runs %}
+      <table>
+        <thead><tr><th>run</th><th>question</th><th>stage</th><th>started</th></tr></thead>
+        <tbody>
+          {% for run in runs %}
+          <tr>
+            <td><a href="/runs/{{ run.run_id }}">{{ run.run_id }}</a></td>
+            <td>{{ run.question }}</td>
+            <td>{{ run.stage }}{% if run.status != 'running' %} ({{ run.status }}){% endif %}</td>
+            <td class="muted">{{ run.started_at }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <p class="muted">No runs yet.</p>
+      {% endif %}
+    </section>
+  </main>
+</body>
+</html>
