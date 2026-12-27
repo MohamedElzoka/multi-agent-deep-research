@@ -1,0 +1,89 @@
+:root { color-scheme: light; }
+
+body {
+  margin: 0;
+  padding: 26px 22px 60px;
+  font: 15px/1.55 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #1c2430;
+  background: #f7f8fa;
+}
+
+header, main { max-width: 980px; margin: 0 auto; }
+
+h1 { font-size: 22px; margin: 0 0 4px; }
+h2 { font-size: 16px; margin: 0 0 12px; }
+.muted { color: #6b7684; }
+.small { font-size: 13px; }
+
+.panel {
+  background: #fff;
+  border: 1px solid #e2e6eb;
+  border-radius: 8px;
+  padding: 16px 18px;
+  margin: 16px 0;
+}
+
+label { display: block; font-size: 13px; color: #4a5563; margin: 10px 0 4px; }
+
+input, textarea, button {
+  font: inherit;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border: 1px solid #cfd6de;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+}
+
+textarea { resize: vertical; }
+
+button {
+  margin-top: 16px;
+  width: auto;
+  padding: 9px 18px;
+  background: #2f5d8a;
+  border-color: #2f5d8a;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover { background: #274d73; }
+
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #eef1f4; font-size: 13px; vertical-align: top; }
+th { background: #f0f3f6; font-weight: 600; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; color: #4a5563; }
+
+a { color: #2f5d8a; }
+
+pre {
+  background: #f4f6f8;
+  border-radius: 6px;
+  padding: 14px;
+  font-size: 13px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 620px;
+  overflow: auto;
+}
+
+.stage-line { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.stage {
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #eef1f4;
+  color: #6b7684;
+}
+.stage.active { background: #2f5d8a; color: #fff; }
+.stage.done { background: #dfeae2; color: #1f6f43; }
+.stage.failed { background: #f6dedb; color: #a83232; }
+
+.st-ok { color: #1f6f43; }
+.st-partial { color: #8a6d1f; }
+.st-failed { color: #a83232; }
+.st-queued { color: #6b7684; }
+.st-running { color: #2f5d8a; }
