@@ -1,0 +1,8 @@
+{
+  "mode": "draft",
+  "status": "draft",
+  "recipient": "mohamedaymanzoka6@gmail.com",
+  "detail": "Saved as a draft at sample-run-report.eml in the run's outbox folder. Nothing was sent (EMAIL_MODE=draft).",
+  "artifact_path": "/workspace/multi-agent-deep-research/runs/sample-run/outbox/sample-run-report.eml",
+  "message_id": ""
+}

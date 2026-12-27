@@ -1,0 +1,21 @@
+{
+  "strategy": "rules",
+  "note": "rule-based plan (no model configured)",
+  "tasks": [
+    {
+      "id": "T1",
+      "question": "LangGraph orchestrating multi agent systems",
+      "rationale": "collect evidence about LangGraph on its own"
+    },
+    {
+      "id": "T2",
+      "question": "CrewAI orchestrating multi agent systems",
+      "rationale": "collect evidence about CrewAI on its own"
+    },
+    {
+      "id": "T3",
+      "question": "langgraph crewai orchestrating multi agent comparison",
+      "rationale": "put the compared options side by side"
+    }
+  ]
+}

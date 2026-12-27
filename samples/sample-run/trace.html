@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Trace · sample-run</title>
+<style>
+  :root { color-scheme: light; }
+  body { font: 15px/1.55 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 28px 32px 60px; color: #1c2430; background: #f7f8fa; }
+  h1 { font-size: 21px; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 30px 0 10px; border-bottom: 1px solid #dde1e6; padding-bottom: 6px; }
+  .muted { color: #6b7684; }
+  .cards { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 4px; }
+  .card { background: #fff; border: 1px solid #e2e6eb; border-radius: 8px; padding: 10px 14px; min-width: 132px; }
+  .card b { display: block; font-size: 19px; font-weight: 600; }
+  .card span { font-size: 12px; color: #6b7684; text-transform: uppercase; letter-spacing: .04em; }
+  table { border-collapse: collapse; width: 100%; background: #fff; border: 1px solid #e2e6eb; border-radius: 8px; overflow: hidden; }
+  th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid #eef1f4; vertical-align: top; font-size: 13px; }
+  th { background: #f0f3f6; font-weight: 600; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; color: #4a5563; }
+  .good { color: #1f6f43; }
+  .bad { color: #a83232; font-weight: 600; }
+  pre { margin: 6px 0 0; padding: 10px; background: #f4f6f8; border-radius: 6px; font-size: 12px; overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
+  details summary { cursor: pointer; color: #34506b; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 5px 0; }
+  .bar-label { width: 120px; font-size: 13px; color: #4a5563; }
+  .bar-track { position: relative; flex: 1; height: 16px; background: #eaeef2; border-radius: 4px; }
+  .bar { position: absolute; top: 0; height: 16px; background: #4b7bb5; border-radius: 4px; }
+  .bar.bad { background: #b5544b; }
+  .bar-ms { width: 80px; text-align: right; font-size: 12px; color: #6b7684; font-variant-numeric: tabular-nums; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .panel { background: #fff; border: 1px solid #e2e6eb; border-radius: 8px; padding: 14px 16px; }
+  ul { margin: 8px 0; padding-left: 20px; }
+</style></head>
+<body>
+<h1>Run trace · sample-run</h1>
+<div class="muted">Started 2026-12-27T17:07:32+02:00 · How do LangGraph and CrewAI differ for orchestrating multi-agent systems?</div>
+
+<div class="cards">
+  <div class="card"><b>0.5s</b><span>wall time</span></div>
+  <div class="card"><b>0</b><span>agent calls</span></div>
+  <div class="card"><b>0</b><span>tokens</span></div>
+  <div class="card"><b>$0.0000</b><span>est. cost</span></div>
+  <div class="card"><b>13</b><span>tool calls</span></div>
+  <div class="card"><b>0</b><span>errors</span></div>
+  <div class="card"><b>0</b><span>retries</span></div>
+</div>
+
+<h2>Stages in order</h2>
+<table><thead><tr><th>stage</th><th>starts at (ms)</th><th>ends at (ms)</th><th>recorded work (ms)</th></tr></thead>
+<tbody><tr><td>orchestrate</td><td class='num'>29</td><td class='num'>29</td><td class='num'>0</td></tr><tr><td>plan</td><td class='num'>45</td><td class='num'>46</td><td class='num'>0</td></tr><tr><td>search</td><td class='num'>47</td><td class='num'>421</td><td class='num'>2587</td></tr><tr><td>aggregate</td><td class='num'>423</td><td class='num'>423</td><td class='num'>0</td></tr><tr><td>write</td><td class='num'>424</td><td class='num'>424</td><td class='num'>0</td></tr><tr><td>deliver</td><td class='num'>424</td><td class='num'>529</td><td class='num'>0</td></tr></tbody></table>
+
+<h2>Parallel search window</h2>
+<div class="muted">Sum of search durations 955 ms inside a 374 ms window.
+Overlaps: T1 ↔ T3 (282 ms), T1 ↔ T2 (282 ms), T3 ↔ T2 (299 ms)</div>
+<div class='bar-row'><span class='bar-label'>T1</span><span class='bar-track'><span class='bar' style='left:0.00%;width:80.21%' title='T1 · 300 ms'></span></span><span class='bar-ms'>300 ms</span></div><div class='bar-row'><span class='bar-label'>T3</span><span class='bar-track'><span class='bar' style='left:4.82%;width:80.16%' title='T3 · 299 ms'></span></span><span class='bar-ms'>299 ms</span></div><div class='bar-row'><span class='bar-label'>T2</span><span class='bar-track'><span class='bar' style='left:4.74%;width:95.26%' title='T2 · 356 ms'></span></span><span class='bar-ms'>356 ms</span></div>
+
+<div class="grid">
+  <div class="panel"><h2 style="margin-top:0">Planner output</h2><ul><li><b>T1</b> LangGraph orchestrating multi agent systems<br><span class='muted'>collect evidence about LangGraph on its own</span></li><li><b>T2</b> CrewAI orchestrating multi agent systems<br><span class='muted'>collect evidence about CrewAI on its own</span></li><li><b>T3</b> langgraph crewai orchestrating multi agent comparison<br><span class='muted'>put the compared options side by side</span></li></ul></div>
+  <div class="panel"><h2 style="margin-top:0">Evidence bundle</h2>
+    <ul>
+      <li>tasks planned: 3</li>
+      <li>tasks ok / partial / failed: 3 / 0 / 0</li>
+      <li>unique sources: 9</li>
+      <li>duplicates removed: 5</li>
+    </ul>
+  </div>
+</div>
+
+<h2>Delivery</h2>
+<div class="panel">
+  <p><b>status:</b> draft &nbsp; <b>mode:</b> draft</p>
+  <p class="muted">Saved as a draft at sample-run-report.eml in the run&#x27;s outbox folder. Nothing was sent (EMAIL_MODE=draft).</p>
+  <p class="muted">recipient: mohamedaymanzoka6@gmail.com · artifact: /workspace/multi-agent-deep-research/runs/sample-run/outbox/sample-run-report.eml</p>
+</div>
+
+<h2>Report the writer produced</h2>
+<div class="panel"><pre># How do LangGraph and CrewAI differ for orchestrating multi-agent systems
+
+## Summary
+
+This report answers the question &quot;How do LangGraph and CrewAI differ for orchestrating multi-agent systems?&quot; from 9 unique sources collected by 3 search tasks, after removing 5 duplicate result(s). Each finding below is an extract from the page it cites, so the wording is the source&#x27;s, not a paraphrase.
+
+## Findings
+
+### T1 - LangGraph orchestrating multi agent systems
+
+- &quot;LangGraph enables granular control over the agent&#x27;s thought process, which has empowered us to make data-driven and deliberate decisions to meet the diverse needs of our guests.” “As Ally advances its exploration of Generative AI, our tech labs is excited by...&quot; [S1]
+- &quot;For a comparison of the open source stack, see Frameworks, runtimes, and harnesses skill helps your coding agent choose between Deep Agents, LangGraph, and LangChain and use their current APIs.&quot; [S2]
+- &quot;If you&#x27;re looking to quickly build agents, check out — a higher-level package built on LangGraph for agents that can plan, use subagents, and leverage file systems for complex tasks.&quot; [S3]
+
+### T2 - CrewAI orchestrating multi agent systems
+
+- &quot;Learn CrewAI through our comprehensive courses: Multi AI Agent Systems with CrewAI - Master the fundamentals of multi-agent systems Practical Multi AI Agents and Advanced Use Cases - Deep dive into advanced implementations CrewAI offers two powerful...&quot; [S7]
+- &quot;CrewAI is built in the open to make multi-agent systems available to all.&quot; [S8]
+
+## Evidence and sources
+
+- [S1] LangGraph: Agent Orchestration Framework for Reliable AI Agents - &lt;https://www.langchain.com/langgraph&gt;
+- [S2] LangGraph overview - Docs by LangChain - &lt;https://docs.langchain.com/oss/python/langgraph/overview&gt;
+- [S3] GitHub - langchain-ai/langgraph: Build resilient agents. · GitHub - &lt;https://github.com/langchain-ai/langgraph&gt;
+- [S4] What is LangGraph - GeeksforGeeks - &lt;https://www.geeksforgeeks.org/machine-learning/what-is-langgraph/&gt; (page not fetched: not_fetched)
+- [S5] LangGraph AI Agent Framework for Production Applications - &lt;https://www.langchain.com/built-with-langgraph&gt; (page not fetched: not_fetched)
+- [S6] CrewAI for Agents — Build CrewAI with your AI coding agent - &lt;https://ai.crewai.com/&gt;
+- [S7] GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex - &lt;https://github.com/crewAIInc/crewAI&gt;
+- [S8] The open source, multi-agent platform | CrewAI - &lt;https://crewai.com/open-source&gt;
+- [S9] CrewAI Documentation - &lt;https://docs.crewai.com/&gt; (page not fetched: not_fetched)
+
+## Limitations
+
+- No language model was configured for this run (LLM_PROVIDER=offline), so the writer produced an extractive report instead of a synthesised one.
+- This report only covers what the search results exposed. It is not a systematic review.
+
+## Conclusion
+
+The collected sources support the following, in their own words:
+
+- LangGraph enables granular control over the agent&#x27;s thought process, which has empowered us to make data-driven and deliberate decisions to meet the diverse needs of our guests.” “As Ally advances its exploration of Generative AI, our tech labs is excited by... [S1]
+- Learn CrewAI through our comprehensive courses: Multi AI Agent Systems with CrewAI - Master the fundamentals of multi-agent systems Practical Multi AI Agents and Advanced Use Cases - Deep dive into advanced implementations CrewAI offers two powerful... [S7]
+- For a comparison of the open source stack, see Frameworks, runtimes, and harnesses skill helps your coding agent choose between Deep Agents, LangGraph, and LangChain and use their current APIs. [S2]
+
+Where the sources are silent or disagree, this report does not settle the question. The limitations above list what is missing.
+</pre></div>
+
+<h2>Every event</h2>
+<table><thead><tr><th>#</th><th>t+ms</th><th>stage</th><th>event</th><th>actor</th><th>duration</th><th>data</th></tr></thead>
+<tbody><tr><td class='num'>1</td><td class='num'>29</td><td>orchestrate</td><td class='good'>run.start</td><td>orchestrator</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;question&quot;: &quot;How do LangGraph and CrewAI differ for orchestrating multi-agent systems?&quot;,
+  &quot;config&quot;: {
+    &quot;llm_provider&quot;: &quot;offline&quot;,
+    &quot;llm_model&quot;: &quot;rule-based (no model)&quot;,
+    &quot;search_backend&quot;: &quot;bing,wikipedia&quot;,
+    &quot;max_tasks&quot;: 4,
+    &quot;results_per_task&quot;: 5,
+    &quot;pages_per_task&quot;: 3,
+    &quot;email_mode&quot;: &quot;draft&quot;,
+    &quot;smtp_configured&quot;: false
+  }
+}</pre></details></td></tr><tr><td class='num'>2</td><td class='num'>45</td><td>plan</td><td class='good'>planner.start</td><td>planner</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;question&quot;: &quot;How do LangGraph and CrewAI differ for orchestrating multi-agent systems?&quot;
+}</pre></details></td></tr><tr><td class='num'>3</td><td class='num'>46</td><td>plan</td><td class='good'>planner.plan</td><td>planner</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;strategy&quot;: &quot;rules&quot;,
+  &quot;tasks&quot;: [
+    {
+      &quot;id&quot;: &quot;T1&quot;,
+      &quot;question&quot;: &quot;LangGraph orchestrating multi agent systems&quot;,
+      &quot;rationale&quot;: &quot;collect evidence about LangGraph on its own&quot;
+    },
+    {
+      &quot;id&quot;: &quot;T2&quot;,
+      &quot;question&quot;: &quot;CrewAI orchestrating multi agent systems&quot;,
+      &quot;rationale&quot;: &quot;collect evidence about CrewAI on its own&quot;
+    },
+    {
+      &quot;id&quot;: &quot;T3&quot;,
+      &quot;question&quot;: &quot;langgraph crewai orchestrating multi agent comparison&quot;,
+      &quot;rationale&quot;: &quot;put the compared options side by side&quot;
+    }
+  ]
+}</pre></details></td></tr><tr><td class='num'>4</td><td class='num'>47</td><td>search</td><td class='good'>search_agent.start</td><td>search_agent:T1</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;task_id&quot;: &quot;T1&quot;,
+  &quot;query&quot;: &quot;LangGraph orchestrating multi agent systems&quot;
+}</pre></details></td></tr><tr><td class='num'>5</td><td class='num'>65</td><td>search</td><td class='good'>search_agent.start</td><td>search_agent:T2</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;task_id&quot;: &quot;T2&quot;,
+  &quot;query&quot;: &quot;CrewAI orchestrating multi agent systems&quot;
+}</pre></details></td></tr><tr><td class='num'>6</td><td class='num'>65</td><td>search</td><td class='good'>search_agent.start</td><td>search_agent:T3</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;task_id&quot;: &quot;T3&quot;,
+  &quot;query&quot;: &quot;langgraph crewai orchestrating multi agent comparison&quot;
+}</pre></details></td></tr><tr><td class='num'>7</td><td class='num'>221</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T3</td><td class='num'>156 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;web_search&quot;,
+  &quot;args&quot;: {
+    &quot;query&quot;: &quot;langgraph crewai orchestrating multi agent comparison&quot;,
+    &quot;backends&quot;: [
+      &quot;bing&quot;,
+      &quot;wikipedia&quot;
+    ],
+    &quot;attempt&quot;: 1
+  },
+  &quot;result&quot;: {
+    &quot;count&quot;: 5,
+    &quot;served_by&quot;: [
+      &quot;bing&quot;
+    ],
+    &quot;urls&quot;: [
+      &quot;https://www.langchain.com/langgraph&quot;,
+      &quot;https://docs.langchain.com/oss/python/langgraph/overview&quot;,
+      &quot;https://github.com/langchain-ai/langgraph&quot;,
+      &quot;https://www.geeksforgeeks.org/machine-learning/what-is-langgraph/&quot;,
+      &quot;https://www.langchain.com/built-with-langgraph&quot;
+    ]
+  }
+}</pre></details></td></tr><tr><td class='num'>8</td><td class='num'>224</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T1</td><td class='num'>177 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;web_search&quot;,
+  &quot;args&quot;: {
+    &quot;query&quot;: &quot;LangGraph orchestrating multi agent systems&quot;,
+    &quot;backends&quot;: [
+      &quot;bing&quot;,
+      &quot;wikipedia&quot;
+    ],
+    &quot;attempt&quot;: 1
+  },
+  &quot;result&quot;: {
+    &quot;count&quot;: 5,
+    &quot;served_by&quot;: [
+      &quot;bing&quot;
+    ],
+    &quot;urls&quot;: [
+      &quot;https://www.langchain.com/langgraph&quot;,
+      &quot;https://docs.langchain.com/oss/python/langgraph/overview&quot;,
+      &quot;https://github.com/langchain-ai/langgraph&quot;,
+      &quot;https://www.geeksforgeeks.org/machine-learning/what-is-langgraph/&quot;,
+      &quot;https://www.langchain.com/built-with-langgraph&quot;
+    ]
+  }
+}</pre></details></td></tr><tr><td class='num'>9</td><td class='num'>231</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T2</td><td class='num'>166 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;web_search&quot;,
+  &quot;args&quot;: {
+    &quot;query&quot;: &quot;CrewAI orchestrating multi agent systems&quot;,
+    &quot;backends&quot;: [
+      &quot;bing&quot;,
+      &quot;wikipedia&quot;
+    ],
+    &quot;attempt&quot;: 1
+  },
+  &quot;result&quot;: {
+    &quot;count&quot;: 4,
+    &quot;served_by&quot;: [
+      &quot;bing&quot;
+    ],
+    &quot;urls&quot;: [
+      &quot;https://ai.crewai.com/&quot;,
+      &quot;https://github.com/crewAIInc/crewAI&quot;,
+      &quot;https://crewai.com/open-source&quot;,
+      &quot;https://docs.crewai.com/&quot;
+    ]
+  }
+}</pre></details></td></tr><tr><td class='num'>10</td><td class='num'>291</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T3</td><td class='num'>70 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;fetch_page&quot;,
+  &quot;args&quot;: {
+    &quot;url&quot;: &quot;https://docs.langchain.com/oss/python/langgraph/overview&quot;
+  },
+  &quot;result&quot;: {
+    &quot;chars&quot;: 4000,
+    &quot;title&quot;: &quot;LangGraph overview - Docs by LangChain&quot;
+  }
+}</pre></details></td></tr><tr><td class='num'>11</td><td class='num'>303</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T1</td><td class='num'>79 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;fetch_page&quot;,
+  &quot;args&quot;: {
+    &quot;url&quot;: &quot;https://docs.langchain.com/oss/python/langgraph/overview&quot;
+  },
+  &quot;result&quot;: {
+    &quot;chars&quot;: 4000,
+    &quot;title&quot;: &quot;LangGraph overview - Docs by LangChain&quot;
+  }
+}</pre></details></td></tr><tr><td class='num'>12</td><td class='num'>319</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T3</td><td class='num'>98 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;fetch_page&quot;,
+  &quot;args&quot;: {
+    &quot;url&quot;: &quot;https://www.langchain.com/langgraph&quot;
+  },
+  &quot;result&quot;: {
+    &quot;chars&quot;: 4000,
+    &quot;title&quot;: &quot;LangGraph: Agent Orchestration Framework for Reliable AI Agents&quot;
+  }
+}</pre></details></td></tr><tr><td class='num'>13</td><td class='num'>328</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T1</td><td class='num'>104 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;fetch_page&quot;,
+  &quot;args&quot;: {
+    &quot;url&quot;: &quot;https://www.langchain.com/langgraph&quot;
+  },
+  &quot;result&quot;: {
+    &quot;chars&quot;: 4000,
+    &quot;title&quot;: &quot;LangGraph: Agent Orchestration Framework for Reliable AI Agents&quot;
+  }
+}</pre></details></td></tr><tr><td class='num'>14</td><td class='num'>346</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T1</td><td class='num'>121 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;fetch_page&quot;,
+  &quot;args&quot;: {
+    &quot;url&quot;: &quot;https://github.com/langchain-ai/langgraph&quot;
+  },
+  &quot;result&quot;: {
+    &quot;chars&quot;: 3354,
+    &quot;title&quot;: &quot;GitHub - langchain-ai/langgraph: Build resilient agents. · GitHub&quot;
+  }
+}</pre></details></td></tr><tr><td class='num'>15</td><td class='num'>347</td><td>search</td><td class='good'>search_agent</td><td>search_agent:T1</td><td class='num'>300 ms</td><td><details><summary>details</summary><pre>{
+  &quot;task_id&quot;: &quot;T1&quot;,
+  &quot;query&quot;: &quot;LangGraph orchestrating multi agent systems&quot;,
+  &quot;sources&quot;: 5,
+  &quot;findings&quot;: 3,
+  &quot;fetch_failures&quot;: 0,
+  &quot;attempts&quot;: 1,
+  &quot;result_status&quot;: &quot;ok&quot;
+}</pre></details></td></tr><tr><td class='num'>16</td><td class='num'>363</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T3</td><td class='num'>141 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;fetch_page&quot;,
+  &quot;args&quot;: {
+    &quot;url&quot;: &quot;https://github.com/langchain-ai/langgraph&quot;
+  },
+  &quot;result&quot;: {
+    &quot;chars&quot;: 3354,
+    &quot;title&quot;: &quot;GitHub - langchain-ai/langgraph: Build resilient agents. · GitHub&quot;
+  }
+}</pre></details></td></tr><tr><td class='num'>17</td><td class='num'>364</td><td>search</td><td class='good'>search_agent</td><td>search_agent:T3</td><td class='num'>299 ms</td><td><details><summary>details</summary><pre>{
+  &quot;task_id&quot;: &quot;T3&quot;,
+  &quot;query&quot;: &quot;langgraph crewai orchestrating multi agent comparison&quot;,
+  &quot;sources&quot;: 5,
+  &quot;findings&quot;: 3,
+  &quot;fetch_failures&quot;: 0,
+  &quot;attempts&quot;: 1,
+  &quot;result_status&quot;: &quot;ok&quot;
+}</pre></details></td></tr><tr><td class='num'>18</td><td class='num'>388</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T2</td><td class='num'>157 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;fetch_page&quot;,
+  &quot;args&quot;: {
+    &quot;url&quot;: &quot;https://github.com/crewAIInc/crewAI&quot;
+  },
+  &quot;result&quot;: {
+    &quot;chars&quot;: 4000,
+    &quot;title&quot;: &quot;GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative in&quot;
+  }
+}</pre></details></td></tr><tr><td class='num'>19</td><td class='num'>406</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T2</td><td class='num'>175 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;fetch_page&quot;,
+  &quot;args&quot;: {
+    &quot;url&quot;: &quot;https://crewai.com/open-source&quot;
+  },
+  &quot;result&quot;: {
+    &quot;chars&quot;: 2728,
+    &quot;title&quot;: &quot;The open source, multi-agent platform | CrewAI&quot;
+  }
+}</pre></details></td></tr><tr><td class='num'>20</td><td class='num'>420</td><td>search</td><td class='good'>tool_call</td><td>search_agent:T2</td><td class='num'>190 ms</td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;fetch_page&quot;,
+  &quot;args&quot;: {
+    &quot;url&quot;: &quot;https://ai.crewai.com/&quot;
+  },
+  &quot;result&quot;: {
+    &quot;chars&quot;: 0,
+    &quot;title&quot;: &quot;CrewAI for Agents — Build CrewAI with your AI coding agent&quot;
+  }
+}</pre></details></td></tr><tr><td class='num'>21</td><td class='num'>421</td><td>search</td><td class='good'>search_agent</td><td>search_agent:T2</td><td class='num'>356 ms</td><td><details><summary>details</summary><pre>{
+  &quot;task_id&quot;: &quot;T2&quot;,
+  &quot;query&quot;: &quot;CrewAI orchestrating multi agent systems&quot;,
+  &quot;sources&quot;: 4,
+  &quot;findings&quot;: 2,
+  &quot;fetch_failures&quot;: 0,
+  &quot;attempts&quot;: 1,
+  &quot;result_status&quot;: &quot;ok&quot;
+}</pre></details></td></tr><tr><td class='num'>22</td><td class='num'>423</td><td>aggregate</td><td class='good'>orchestrator.evidence_ready</td><td>orchestrator</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;tasks&quot;: 3,
+  &quot;ok&quot;: 3,
+  &quot;partial&quot;: 0,
+  &quot;failed&quot;: 0,
+  &quot;sources&quot;: 9,
+  &quot;duplicates&quot;: 5,
+  &quot;findings&quot;: 8,
+  &quot;fetch_ok&quot;: 6,
+  &quot;fetch_failed&quot;: 0
+}</pre></details></td></tr><tr><td class='num'>23</td><td class='num'>424</td><td>write</td><td class='good'>writer.start</td><td>writer</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;sources&quot;: 9,
+  &quot;findings&quot;: 8
+}</pre></details></td></tr><tr><td class='num'>24</td><td class='num'>424</td><td>write</td><td class='good'>writer.report</td><td>writer</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;title&quot;: &quot;How do LangGraph and CrewAI differ for orchestrating multi-agent systems&quot;,
+  &quot;chars&quot;: 3890,
+  &quot;strategy&quot;: &quot;rules&quot;
+}</pre></details></td></tr><tr><td class='num'>25</td><td class='num'>424</td><td>deliver</td><td class='good'>emailer.start</td><td>emailer</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;mode&quot;: &quot;draft&quot;
+}</pre></details></td></tr><tr><td class='num'>26</td><td class='num'>529</td><td>deliver</td><td class='good'>tool_call</td><td>emailer</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;tool&quot;: &quot;write_draft&quot;,
+  &quot;args&quot;: {
+    &quot;path&quot;: &quot;/workspace/multi-agent-deep-research/runs/sample-run/outbox/sample-run-report.eml&quot;
+  },
+  &quot;result&quot;: {
+    &quot;bytes&quot;: 10098,
+    &quot;to&quot;: &quot;mohamedaymanzoka6@gmail.com&quot;
+  }
+}</pre></details></td></tr><tr><td class='num'>27</td><td class='num'>529</td><td>deliver</td><td class='good'>delivery</td><td>emailer</td><td class='num'></td><td><details><summary>details</summary><pre>{
+  &quot;mode&quot;: &quot;draft&quot;,
+  &quot;status&quot;: &quot;draft&quot;,
+  &quot;recipient&quot;: &quot;mohamedaymanzoka6@gmail.com&quot;,
+  &quot;detail&quot;: &quot;Saved as a draft at sample-run-report.eml in the run&#x27;s outbox folder. Nothing was sent (EMAIL_MODE=draft).&quot;,
+  &quot;artifact_path&quot;: &quot;/workspace/multi-agent-deep-research/runs/sample-run/outbox/sample-run-report.eml&quot;,
+  &quot;message_id&quot;: &quot;&quot;
+}</pre></details></td></tr></tbody></table>
+</body></html>

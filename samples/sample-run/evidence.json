@@ -1,0 +1,373 @@
+{
+  "tasks": [
+    {
+      "id": "T1",
+      "question": "LangGraph orchestrating multi agent systems",
+      "rationale": "collect evidence about LangGraph on its own"
+    },
+    {
+      "id": "T2",
+      "question": "CrewAI orchestrating multi agent systems",
+      "rationale": "collect evidence about CrewAI on its own"
+    },
+    {
+      "id": "T3",
+      "question": "langgraph crewai orchestrating multi agent comparison",
+      "rationale": "put the compared options side by side"
+    }
+  ],
+  "results": [
+    {
+      "task_id": "T1",
+      "status": "ok",
+      "sources": [
+        {
+          "id": "S1",
+          "title": "LangGraph: Agent Orchestration Framework for Reliable AI Agents",
+          "url": "https://www.langchain.com/langgraph",
+          "domain": "langchain.com",
+          "snippet": "Control agent workflows with LangGraph: durable execution, memory, streaming, and human-in-the-loop.",
+          "excerpt": "New: LangSmith Managed Agents. The simplest way to build and deploy persistent agents. New users can build for free through 12/31. Balance agent control with agency Design agents that reliably handle complex tasks with LangGraph, an agent runtime and low-level orchestration framework. Trusted by companies shaping the future of agents Guide, moderate, and control your agent with human-in-the-loop Prevent agents from veering off course with easy-to-add moderation and quality controls. Add human-in-the-loop checks to steer and approve agent actions. Build expressive, customizable agent workflows LangGraph’s low-level primitives provide the flexibility needed to create fully customizable agents. Design diverse control flows — single, multi-agent, hierarchical — all using one framework. See different agent architectures Persist memory for future interactions LangGraph’s built-in memory stores conversation histories and maintains context over time, enabling rich, personalized interactions across sessions. First-class streaming for better UX design Bridge user expectations and agent capabilities with native token-by-token streaming, showing agent reasoning and actions in real time. Foundation: Introduction to LangGraph Learn the basics of LangGraph in this LangChain Academy Course. You'll learn about how to leverage state, memory, human-in-the-loop, and more for your agents. Developers trust LangGraph to build reliable agents Build and ship agents fast with any model provider. Use high-level abstractions or fine-grained control as needed. “LangChain is streets ahead with what they've put forward with LangGraph. LangGraph sets the foundation for how we can build and scale AI workloads — from conversational agents, complex task automation, to custom LLM-backed experiences that 'just work'. The next chapter in building complex production-ready features with LLMs is agentic, and with LangGraph and LangSmith, LangChain delivers an out-of-the-box solution to iterate quickly, debug immediately, and scale effortlessly.” “LangGraph has been instrumental for our AI development. Its robust framework for building stateful, multi-actor applications with LLMs has transformed how we evaluate and optimize the performance of our AI guest-facing solutions. LangGraph enables granular control over the agent's thought process, which has empowered us to make data-driven and deliberate decisions to meet the diverse needs of our guests.” “As Ally advances its exploration of Generative AI, our tech labs is excited by LangGraph, the new library from LangChain, which is central to our experiments with multi-actor agentic workflows. We are committed to deepening our partnership with LangChain.” Chief Information, Data and Digital Officer How is LangGraph different from other agent frameworks? Other agentic frameworks can work for simple, generic tasks but fall short for complex tasks bespoke to a company’s needs. LangGraph provides a more expressive framework to handle companies’ unique tasks without restricting users to a single black-box cognitive architecture. Does LangGraph impact the performance of my app? LangGraph will not add any overhead to your code and is specifically designed with streaming workflows in mind. Is LangGraph open source? Is it free? Yes. LangGraph is an MIT-licensed open-source library and is free to use. What are my options if I want to deploy my agent? You can deploy your agent using , available in the LangSmith Plus and Enterprise plans. It has the following agent deployment options: Fully managed and hosted as part of LangSmith (our unified observability and evals platform). Deploy quickly, with automatic updates and zero maintenance. SaaS control plane with a self-hosted data plane. No data leaves your VPC. Provisioning and scaling is managed as a service. Deploy your agent entirely on your own infrastructure. See what your agent is really doing LangSmith, our agent engineering platform, helps developers debug every agent decision",
+          "fetch_status": "ok",
+          "fetch_error": ""
+        },
+        {
+          "id": "S2",
+          "title": "LangGraph overview - Docs by LangChain",
+          "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+          "domain": "docs.langchain.com",
+          "snippet": "LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of …Read more",
+          "excerpt": "Fetch the complete documentation index at: Use this file to discover all available pages before exploring further. LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph. LangGraph focuses on orchestration capabilities such as . It does not prescribe prompts or agent architecture. Before you start, learn the building blocks agents use, especially for those integrations, but LangGraph does not require LangChain. If you want a higher-level agent loop first, use . Use LangGraph when you need explicit control over state and control flow. How LangChain products fit together : planning, subagents, filesystem tools, and context management on top of LangGraph. is the agent framework: abstractions and integrations for models, tools, and agent loops. is the orchestration runtime: durable execution, streaming, human-in-the-loop, and persistence. is the platform for tracing, evaluation, prompts, and deployment across frameworks. detects issues in LangGraph agent traces and proposes fixes. You can open a pull request with the proposed fix from the Engine tab. is the no-code agent builder for templates, integrations, and routine automation. For a comparison of the open source stack, see Frameworks, runtimes, and harnesses skill helps your coding agent choose between Deep Agents, LangGraph, and LangChain and use their current APIs. To install it, see For a full calculator agent, see the LangGraph provides the runtime primitives for stateful, long-running workflows. It does not abstract prompts or force a fixed agent architecture. Deterministic and agentic steps : Combine hand-coded nodes with model-driven nodes in one graph. : Checkpoint state and resume after failures or pauses. : Pause execution, inspect or edit state, then continue. : Short-term thread state and longer-term memory across sessions. : Stream tokens, state updates, and other events as the graph runs. Integrations, deployment, and observability LangGraph works on its own. However, you can also pair it with other LangChain products: Integrations and agent abstractions built on LangGraph. Deploy and scale stateful agents, with visual prototyping in Studio. Trace requests, evaluate outputs, and monitor deployments. Frameworks, runtimes, and harnesses Incorporate existing code and other frameworks (wrap a non-LangGraph agent for LangSmith Agent Server) to your agent of choice via MCP for real-time answers. {\"docsConfig\":{\"theme\":\"aspen\",\"$schema\":\"https://mintlify.com/docs.json\",\"name\":\"Docs by LangChain\",\"description\":\"Documentation for LangSmith, Fleet, and our open source packages.\",\"colors\":{\"primary\":\"#161F34\",\"light\":\"#7FC8FF\",\"dark\":\"#006DDD\"},\"logo\":{\"light\":\"https://mintcdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-docs-dark-blue.png?fit=max\\u0026auto=format\\u0026n=nQm-sjd_MByLhgeW\\u0026q=85\\u0026s=5babf1a1962208fd7eed942fa2432ecb\",\"dark\":\"https://mintcdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-docs-light-blue.png?fit=max\\u0026auto=format\\u0026n=nQm-sjd_MByLhgeW\\u0026q=85\\u0026s=0bcd2a1f2599ed228bcedf0f535b45b1\"},\"favicon\":{\"light\":\"https://mintcdn.com/langchain-5e9cc07a/8njVp3mXF3LrAS1d/images/brand/docs-favicon.png?fit=max\\u0026auto=format\\u0026n=8njVp3mXF3LrAS1d\\u0026q=85\\u0026s=a61c2b4666f558992e1fd44750b08465\",\"dark\":\"https://mintcdn.com/langchain-5e9cc07a/8njVp3mXF3LrAS1d/images/brand/docs-favicon.png?fit=max\\u0026auto=format\\u0026n=8njVp3mXF3LrAS1d\\u0026q=85\\u0026s=a61c2b4666f558992e1fd44750b08465\"},\"appearance\":{\"default\":\"system\",\"strict\":false},\"background\":{\"color\":{\"light\":\"#FFFFFF\",\"dark\":\"#030710\"}},\"navbar\":{\"links\":[{\"icon\":\"message\",\"href\":\"https://chat.langchain.com/\",\"label\":\"Ask AI\"},{\"icon\":\"brand-github\",\"href\":\"https://github.com/langchain-ai\",\"label\":\"GitHub\"}],\"primary\":{\"type\":\"button\",\"label\":\"Try LangSmith\",\"href\":\"https://s",
+          "fetch_status": "ok",
+          "fetch_error": ""
+        },
+        {
+          "id": "S3",
+          "title": "GitHub - langchain-ai/langgraph: Build resilient agents. · GitHub",
+          "url": "https://github.com/langchain-ai/langgraph",
+          "domain": "github.com",
+          "snippet": "LangGraph ecosystem While LangGraph can be used standalone, it also integrates seamlessly with any LangChain product, giving …Read more",
+          "excerpt": "You signed in with another tab or window. You signed out in another tab or window. You switched accounts on another tab or window. Low-level orchestration framework for building stateful agents. Trusted by companies shaping the future of agents – including Klarna, Replit, Elastic, and more – LangGraph is a low-level orchestration framework for building, managing, and deploying long-running, stateful agents. If you're looking to quickly build agents, check out — a higher-level package built on LangGraph for agents that can plan, use subagents, and leverage file systems for complex tasks. For an equivalent JS/TS library, check out LangGraph provides low-level supporting infrastructure for long-running, stateful workflow or agent: — Build agents that persist through failures and can run for extended periods, automatically resuming from exactly where they left off. — Seamlessly incorporate human oversight by inspecting and modifying agent state at any point during execution. — Create truly stateful agents with both short-term working memory for ongoing reasoning and long-term persistent memory across sessions. — Gain deep visibility into complex agent behavior with visualization tools that trace execution paths, capture state transitions, and provide detailed runtime metrics. — Deploy sophisticated agent systems confidently with scalable infrastructure designed to handle the unique challenges of stateful, long-running workflows. For developing, debugging, and deploying AI agents and LLM applications, see While LangGraph can be used standalone, it also integrates seamlessly with any LangChain product, giving developers a full suite of tools for building agents. To improve your LLM application development, pair LangGraph with: – Build agents that can plan, use subagents, and leverage file systems for complex tasks. – Provides integrations and composable components to streamline LLM application development. – Helpful for agent evals and observability. Debug poor-performing LLM app runs, evaluate agent trajectories, gain visibility in production, and improve performance over time. – Deploy and scale agents effortlessly with a purpose-built deployment platform for long-running, stateful workflows. Discover, reuse, configure, and share agents across teams – and iterate quickly with visual prototyping in – Comprehensive documentation, including conceptual overviews and guides reference.langchain.com/python/langgraph – API reference docs for LangGraph packages – Get started building with LangGraph – Chat with the LangChain documentation and get answers to your questions to connect with the community and share all of your technical questions, ideas, and feedback. – Quick, actionable code snippets for topics such as streaming, adding memory & persistence, and design patterns (e.g. branching, subgraphs, etc.). – Learn the basics of LangGraph in our free, structured course. – Hear how industry leaders use LangGraph to ship AI applications at scale. – Learn how to contribute to LangChain projects and find good first issues. – Our community guidelines and standards for participation. . The public interface draws inspiration from . LangGraph is built by LangChain Inc, the creators of LangChain, but can be used without LangChain. docs.langchain.com/oss/python/langgraph/ You can’t perform that action at this time.",
+          "fetch_status": "ok",
+          "fetch_error": ""
+        },
+        {
+          "id": "S4",
+          "title": "What is LangGraph - GeeksforGeeks",
+          "url": "https://www.geeksforgeeks.org/machine-learning/what-is-langgraph/",
+          "domain": "geeksforgeeks.org",
+          "snippet": "Apr 14, 2026 · LangGraph is an open-source framework from LangChain designed to build and manage AI agent workflows using …Read more",
+          "excerpt": "",
+          "fetch_status": "not_fetched",
+          "fetch_error": ""
+        },
+        {
+          "id": "S5",
+          "title": "LangGraph AI Agent Framework for Production Applications",
+          "url": "https://www.langchain.com/built-with-langgraph",
+          "domain": "langchain.com",
+          "snippet": "Read the customer stories from companies that choose LangGraph to build their production GenAI applications.",
+          "excerpt": "",
+          "fetch_status": "not_fetched",
+          "fetch_error": ""
+        }
+      ],
+      "findings": [
+        {
+          "text": "LangGraph enables granular control over the agent's thought process, which has empowered us to make data-driven and deliberate decisions to meet the diverse needs of our guests.” “As Ally advances its exploration of Generative AI, our tech labs is excited by... [S1]",
+          "url": "https://www.langchain.com/langgraph",
+          "source_id": "S1"
+        },
+        {
+          "text": "For a comparison of the open source stack, see Frameworks, runtimes, and harnesses skill helps your coding agent choose between Deep Agents, LangGraph, and LangChain and use their current APIs. [S2]",
+          "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+          "source_id": "S2"
+        },
+        {
+          "text": "If you're looking to quickly build agents, check out — a higher-level package built on LangGraph for agents that can plan, use subagents, and leverage file systems for complex tasks. [S3]",
+          "url": "https://github.com/langchain-ai/langgraph",
+          "source_id": "S3"
+        }
+      ],
+      "attempts": 1,
+      "error": "",
+      "started_at": 565.991663672,
+      "ended_at": 566.291262325
+    },
+    {
+      "task_id": "T2",
+      "status": "ok",
+      "sources": [
+        {
+          "id": "S6",
+          "title": "CrewAI for Agents — Build CrewAI with your AI coding agent",
+          "url": "https://ai.crewai.com/",
+          "domain": "ai.crewai.com",
+          "snippet": "CrewAI is now AI-native for the agents that build with it. Skills, llms.txt, AGENTS.md, and one-command Enterprise deploy — so …",
+          "excerpt": "",
+          "fetch_status": "ok",
+          "fetch_error": ""
+        },
+        {
+          "id": "S7",
+          "title": "GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex",
+          "url": "https://github.com/crewAIInc/crewAI",
+          "domain": "github.com",
+          "snippet": "CrewAI is an open-source Python framework with high-level abstractions and low-level APIs for building production-ready multi-agent …",
+          "excerpt": "You signed in with another tab or window. You signed out in another tab or window. You switched accounts on another tab or window. Fast and Flexible Multi-Agent Automation Framework CrewAI is an open-source Python framework with high-level abstractions and low-level APIs for building production-ready multi-agent workflows. It gives developers autonomous agent collaboration through Crews and precise, event-driven control through Flows. : Optimize for autonomy and collaborative intelligence with role-based AI agents. : Build event-driven automations that combine precise workflow control, single LLM calls, and native support for Crews. With over 100,000 developers certified through our community courses at , CrewAI is rapidly becoming the standard for production-ready agentic automation. For organizations that need a commercial control plane around CrewAI, adds managed deployment, observability, governance, security, and enterprise support. You can try one part of the suite, the Crew Control Plane Key Features: : Monitor and track your AI agents and workflows in real-time, including metrics, logs, and traces. : A centralized platform for managing, monitoring, and scaling your AI agents and workflows. : Easily connect with existing enterprise systems, data sources, and cloud infrastructure. : Built-in robust security and compliance measures ensuring safe deployment and management. : Real-time analytics and reporting to optimize performance and decision-making. : Dedicated enterprise support to ensure uninterrupted operation and quick resolution of issues. On-premise and Cloud Deployment Options : Deploy CrewAI AMP on-premise or in the cloud, depending on your security and compliance requirements. CrewAI AMP is designed for enterprises seeking a powerful, reliable solution to transform complex business processes into efficient, intelligent automations. Connecting Your Crew to a Model Frequently Asked Questions (FAQ) Using an AI coding agent? Teach it CrewAI best practices in one command: /plugin marketplace add crewAIInc/skills /plugin install crewai-skills@crewai-plugins /reload-plugins Four skills that activate automatically when you ask relevant CrewAI questions: Scaffolding new projects, choosing between Configuring agents — role, goal, backstory, tools, LLMs, memory, guardrails Writing task descriptions, dependencies, structured output ( Cursor, Codex, Windsurf, and others ( npx skills add crewaiinc/skills — structured instructions that teach coding agents how to scaffold Flows, configure Crews, design agents and tasks, and follow CrewAI patterns. CrewAI unlocks the true potential of multi-agent automation, delivering speed, flexibility, and control through Crews of AI agents and event-driven Flows: : Designed specifically for agent orchestration, with a lightweight Python core and clean primitives for real-world automation. : Optimized for speed and minimal resource usage, enabling faster execution. Flexible Low-Level Customization : Complete freedom to customize everything from workflows and system architecture to agent behaviors, internal prompts, and execution logic. : Proven effective for simple tasks, complex workflows, and production-grade automation. : Backed by a rapidly growing community of over developers offering comprehensive support and resources. CrewAI empowers developers and teams to build intelligent automations that balance simplicity, flexibility, and production-grade control. Setup and run your first CrewAI agents by following this tutorial. Learn CrewAI through our comprehensive courses: Multi AI Agent Systems with CrewAI - Master the fundamentals of multi-agent systems Practical Multi AI Agents and Advanced Use Cases - Deep dive into advanced implementations CrewAI offers two powerful, complementary approaches that work seamlessly together to build sophisticated AI applications: : Teams of AI agents with true autonomy and agency, working together to accomplish complex tasks through role-based collaborati",
+          "fetch_status": "ok",
+          "fetch_error": ""
+        },
+        {
+          "id": "S8",
+          "title": "The open source, multi-agent platform | CrewAI",
+          "url": "https://crewai.com/open-source",
+          "domain": "crewai.com",
+          "snippet": "Why CrewAI Open Source? CrewAI is built in the open to make multi-agent systems available to all. Teams have the freedom to …",
+          "excerpt": "Loved by AI builders. Trusted by AI leaders. Used by 65% of the Fortune 500. CrewAI is built in the open to make multi-agent systems available to all. Teams have the freedom to create, orchestrate, and scale agents without barriers. Backed by more than 100,000 developers, CrewAI sets the standard for transparent, reliable, and enterprise-capable AI. CrewAI agents can now plan through long-running, complex tasks and recover automatically when errors get in the way. 100s of open-source tools out of the box CrewAI provides AI agents with hundreds of open-source tools out of the box — search the Internet, interact with websites, query vector databases, run code, and much more. With first-class support for MCP (Model Context Protocol), Custom MCP Servers, and native sandbox tools for E2B and Daytona, agents can safely execute code and call any tool you need, anywhere. Sophisticated memory-management CrewAI’s memory system is built for real production agents going beyond search-backed storage, acting as a cognitive layer that intelligently remembers, resolves contradictions, forgets intentionally, and knows when it lacks context. Updated for extreme performance, simplicity, and bleeding edge workflows. CrewAI transforms a set of AI agents into a crew of AI agents that supporting protocols such as MCP for tooling and A2A for agent collaboration and discovery Capture runtime state at every step Checkpointing is a core pillar for deploying agentic systems to production. It lets users replay from specific steps, fork workflows, and run tasks with different inputs without starting from scratch. Connect Crews with the A2A protocol Run crews, flows, tasks, tools, knowledge, memory, and LLM calls asynchronously with native async/await support. Streaming results flow back in real time from flows and crews, and async context managers make resource cleanup automatic. Write the orchestration you want — CrewAI handles the concurrency. Simply describe an AI agent's role, goal, and backstory to get started. Optionally, you can specify its LLM, enable reasoning and memory, attach tools and skills, and configure checkpointing. Set the LLM and enable reasoning, memory, or skills Specify tools, knowledge sources, and sandbox environments Be part of a global developer community Connect with like-minded developers in our forum, contribute to the open-source project on GitHub, and collaborate on exciting AI automation projects. Together, we can accelerate the development of cutting-edge AI solutions. An open-source agent framework with high-level abstractions and low-level APIs for building complex, agent-driven workflows. Build your first CrewAI Flow in minutes with orchestration, state, and an agent crew.",
+          "fetch_status": "ok",
+          "fetch_error": ""
+        },
+        {
+          "id": "S9",
+          "title": "CrewAI Documentation",
+          "url": "https://docs.crewai.com/",
+          "domain": "docs.crewai.com",
+          "snippet": "Build collaborative AI agents, crews, and flows — production ready from day one.",
+          "excerpt": "",
+          "fetch_status": "not_fetched",
+          "fetch_error": ""
+        }
+      ],
+      "findings": [
+        {
+          "text": "Learn CrewAI through our comprehensive courses: Multi AI Agent Systems with CrewAI - Master the fundamentals of multi-agent systems Practical Multi AI Agents and Advanced Use Cases - Deep dive into advanced implementations CrewAI offers two powerful... [S7]",
+          "url": "https://github.com/crewAIInc/crewAI",
+          "source_id": "S7"
+        },
+        {
+          "text": "CrewAI is built in the open to make multi-agent systems available to all. [S8]",
+          "url": "https://crewai.com/open-source",
+          "source_id": "S8"
+        }
+      ],
+      "attempts": 1,
+      "error": "",
+      "started_at": 566.009431139,
+      "ended_at": 566.36518321
+    },
+    {
+      "task_id": "T3",
+      "status": "ok",
+      "sources": [
+        {
+          "id": "",
+          "title": "LangGraph: Agent Orchestration Framework for Reliable AI Agents",
+          "url": "https://www.langchain.com/langgraph",
+          "domain": "langchain.com",
+          "snippet": "Control agent workflows with LangGraph: durable execution, memory, streaming, and human-in-the-loop.",
+          "excerpt": "New: LangSmith Managed Agents. The simplest way to build and deploy persistent agents. New users can build for free through 12/31. Balance agent control with agency Design agents that reliably handle complex tasks with LangGraph, an agent runtime and low-level orchestration framework. Trusted by companies shaping the future of agents Guide, moderate, and control your agent with human-in-the-loop Prevent agents from veering off course with easy-to-add moderation and quality controls. Add human-in-the-loop checks to steer and approve agent actions. Build expressive, customizable agent workflows LangGraph’s low-level primitives provide the flexibility needed to create fully customizable agents. Design diverse control flows — single, multi-agent, hierarchical — all using one framework. See different agent architectures Persist memory for future interactions LangGraph’s built-in memory stores conversation histories and maintains context over time, enabling rich, personalized interactions across sessions. First-class streaming for better UX design Bridge user expectations and agent capabilities with native token-by-token streaming, showing agent reasoning and actions in real time. Foundation: Introduction to LangGraph Learn the basics of LangGraph in this LangChain Academy Course. You'll learn about how to leverage state, memory, human-in-the-loop, and more for your agents. Developers trust LangGraph to build reliable agents Build and ship agents fast with any model provider. Use high-level abstractions or fine-grained control as needed. “LangChain is streets ahead with what they've put forward with LangGraph. LangGraph sets the foundation for how we can build and scale AI workloads — from conversational agents, complex task automation, to custom LLM-backed experiences that 'just work'. The next chapter in building complex production-ready features with LLMs is agentic, and with LangGraph and LangSmith, LangChain delivers an out-of-the-box solution to iterate quickly, debug immediately, and scale effortlessly.” “LangGraph has been instrumental for our AI development. Its robust framework for building stateful, multi-actor applications with LLMs has transformed how we evaluate and optimize the performance of our AI guest-facing solutions. LangGraph enables granular control over the agent's thought process, which has empowered us to make data-driven and deliberate decisions to meet the diverse needs of our guests.” “As Ally advances its exploration of Generative AI, our tech labs is excited by LangGraph, the new library from LangChain, which is central to our experiments with multi-actor agentic workflows. We are committed to deepening our partnership with LangChain.” Chief Information, Data and Digital Officer How is LangGraph different from other agent frameworks? Other agentic frameworks can work for simple, generic tasks but fall short for complex tasks bespoke to a company’s needs. LangGraph provides a more expressive framework to handle companies’ unique tasks without restricting users to a single black-box cognitive architecture. Does LangGraph impact the performance of my app? LangGraph will not add any overhead to your code and is specifically designed with streaming workflows in mind. Is LangGraph open source? Is it free? Yes. LangGraph is an MIT-licensed open-source library and is free to use. What are my options if I want to deploy my agent? You can deploy your agent using , available in the LangSmith Plus and Enterprise plans. It has the following agent deployment options: Fully managed and hosted as part of LangSmith (our unified observability and evals platform). Deploy quickly, with automatic updates and zero maintenance. SaaS control plane with a self-hosted data plane. No data leaves your VPC. Provisioning and scaling is managed as a service. Deploy your agent entirely on your own infrastructure. See what your agent is really doing LangSmith, our agent engineering platform, helps developers debug every agent decision",
+          "fetch_status": "ok",
+          "fetch_error": ""
+        },
+        {
+          "id": "",
+          "title": "LangGraph overview - Docs by LangChain",
+          "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+          "domain": "docs.langchain.com",
+          "snippet": "LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of …",
+          "excerpt": "Fetch the complete documentation index at: Use this file to discover all available pages before exploring further. LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph. LangGraph focuses on orchestration capabilities such as . It does not prescribe prompts or agent architecture. Before you start, learn the building blocks agents use, especially for those integrations, but LangGraph does not require LangChain. If you want a higher-level agent loop first, use . Use LangGraph when you need explicit control over state and control flow. How LangChain products fit together : planning, subagents, filesystem tools, and context management on top of LangGraph. is the agent framework: abstractions and integrations for models, tools, and agent loops. is the orchestration runtime: durable execution, streaming, human-in-the-loop, and persistence. is the platform for tracing, evaluation, prompts, and deployment across frameworks. detects issues in LangGraph agent traces and proposes fixes. You can open a pull request with the proposed fix from the Engine tab. is the no-code agent builder for templates, integrations, and routine automation. For a comparison of the open source stack, see Frameworks, runtimes, and harnesses skill helps your coding agent choose between Deep Agents, LangGraph, and LangChain and use their current APIs. To install it, see For a full calculator agent, see the LangGraph provides the runtime primitives for stateful, long-running workflows. It does not abstract prompts or force a fixed agent architecture. Deterministic and agentic steps : Combine hand-coded nodes with model-driven nodes in one graph. : Checkpoint state and resume after failures or pauses. : Pause execution, inspect or edit state, then continue. : Short-term thread state and longer-term memory across sessions. : Stream tokens, state updates, and other events as the graph runs. Integrations, deployment, and observability LangGraph works on its own. However, you can also pair it with other LangChain products: Integrations and agent abstractions built on LangGraph. Deploy and scale stateful agents, with visual prototyping in Studio. Trace requests, evaluate outputs, and monitor deployments. Frameworks, runtimes, and harnesses Incorporate existing code and other frameworks (wrap a non-LangGraph agent for LangSmith Agent Server) to your agent of choice via MCP for real-time answers. {\"docsConfig\":{\"theme\":\"aspen\",\"$schema\":\"https://mintlify.com/docs.json\",\"name\":\"Docs by LangChain\",\"description\":\"Documentation for LangSmith, Fleet, and our open source packages.\",\"colors\":{\"primary\":\"#161F34\",\"light\":\"#7FC8FF\",\"dark\":\"#006DDD\"},\"logo\":{\"light\":\"https://mintcdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-docs-dark-blue.png?fit=max\\u0026auto=format\\u0026n=nQm-sjd_MByLhgeW\\u0026q=85\\u0026s=5babf1a1962208fd7eed942fa2432ecb\",\"dark\":\"https://mintcdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-docs-light-blue.png?fit=max\\u0026auto=format\\u0026n=nQm-sjd_MByLhgeW\\u0026q=85\\u0026s=0bcd2a1f2599ed228bcedf0f535b45b1\"},\"favicon\":{\"light\":\"https://mintcdn.com/langchain-5e9cc07a/8njVp3mXF3LrAS1d/images/brand/docs-favicon.png?fit=max\\u0026auto=format\\u0026n=8njVp3mXF3LrAS1d\\u0026q=85\\u0026s=a61c2b4666f558992e1fd44750b08465\",\"dark\":\"https://mintcdn.com/langchain-5e9cc07a/8njVp3mXF3LrAS1d/images/brand/docs-favicon.png?fit=max\\u0026auto=format\\u0026n=8njVp3mXF3LrAS1d\\u0026q=85\\u0026s=a61c2b4666f558992e1fd44750b08465\"},\"appearance\":{\"default\":\"system\",\"strict\":false},\"background\":{\"color\":{\"light\":\"#FFFFFF\",\"dark\":\"#030710\"}},\"navbar\":{\"links\":[{\"icon\":\"message\",\"href\":\"https://chat.langchain.com/\",\"label\":\"Ask AI\"},{\"icon\":\"brand-github\",\"href\":\"https://github.com/langchain-ai\",\"label\":\"GitHub\"}],\"primary\":{\"type\":\"button\",\"label\":\"Try LangSmith\",\"href\":\"https://s",
+          "fetch_status": "ok",
+          "fetch_error": ""
+        },
+        {
+          "id": "",
+          "title": "GitHub - langchain-ai/langgraph: Build resilient agents. · GitHub",
+          "url": "https://github.com/langchain-ai/langgraph",
+          "domain": "github.com",
+          "snippet": "LangGraph ecosystem While LangGraph can be used standalone, it also integrates seamlessly with any LangChain product, giving …",
+          "excerpt": "You signed in with another tab or window. You signed out in another tab or window. You switched accounts on another tab or window. Low-level orchestration framework for building stateful agents. Trusted by companies shaping the future of agents – including Klarna, Replit, Elastic, and more – LangGraph is a low-level orchestration framework for building, managing, and deploying long-running, stateful agents. If you're looking to quickly build agents, check out — a higher-level package built on LangGraph for agents that can plan, use subagents, and leverage file systems for complex tasks. For an equivalent JS/TS library, check out LangGraph provides low-level supporting infrastructure for long-running, stateful workflow or agent: — Build agents that persist through failures and can run for extended periods, automatically resuming from exactly where they left off. — Seamlessly incorporate human oversight by inspecting and modifying agent state at any point during execution. — Create truly stateful agents with both short-term working memory for ongoing reasoning and long-term persistent memory across sessions. — Gain deep visibility into complex agent behavior with visualization tools that trace execution paths, capture state transitions, and provide detailed runtime metrics. — Deploy sophisticated agent systems confidently with scalable infrastructure designed to handle the unique challenges of stateful, long-running workflows. For developing, debugging, and deploying AI agents and LLM applications, see While LangGraph can be used standalone, it also integrates seamlessly with any LangChain product, giving developers a full suite of tools for building agents. To improve your LLM application development, pair LangGraph with: – Build agents that can plan, use subagents, and leverage file systems for complex tasks. – Provides integrations and composable components to streamline LLM application development. – Helpful for agent evals and observability. Debug poor-performing LLM app runs, evaluate agent trajectories, gain visibility in production, and improve performance over time. – Deploy and scale agents effortlessly with a purpose-built deployment platform for long-running, stateful workflows. Discover, reuse, configure, and share agents across teams – and iterate quickly with visual prototyping in – Comprehensive documentation, including conceptual overviews and guides reference.langchain.com/python/langgraph – API reference docs for LangGraph packages – Get started building with LangGraph – Chat with the LangChain documentation and get answers to your questions to connect with the community and share all of your technical questions, ideas, and feedback. – Quick, actionable code snippets for topics such as streaming, adding memory & persistence, and design patterns (e.g. branching, subgraphs, etc.). – Learn the basics of LangGraph in our free, structured course. – Hear how industry leaders use LangGraph to ship AI applications at scale. – Learn how to contribute to LangChain projects and find good first issues. – Our community guidelines and standards for participation. . The public interface draws inspiration from . LangGraph is built by LangChain Inc, the creators of LangChain, but can be used without LangChain. docs.langchain.com/oss/python/langgraph/ You can’t perform that action at this time.",
+          "fetch_status": "ok",
+          "fetch_error": ""
+        },
+        {
+          "id": "",
+          "title": "What is LangGraph - GeeksforGeeks",
+          "url": "https://www.geeksforgeeks.org/machine-learning/what-is-langgraph/",
+          "domain": "geeksforgeeks.org",
+          "snippet": "Apr 14, 2026 · LangGraph is an open-source framework from LangChain designed to build and manage AI agent workflows using …",
+          "excerpt": "",
+          "fetch_status": "not_fetched",
+          "fetch_error": ""
+        },
+        {
+          "id": "",
+          "title": "LangGraph AI Agent Framework for Production Applications",
+          "url": "https://www.langchain.com/built-with-langgraph",
+          "domain": "langchain.com",
+          "snippet": "Read the customer stories from companies that choose LangGraph to build their production GenAI applications.",
+          "excerpt": "",
+          "fetch_status": "not_fetched",
+          "fetch_error": ""
+        }
+      ],
+      "findings": [
+        {
+          "text": "LangGraph enables granular control over the agent's thought process, which has empowered us to make data-driven and deliberate decisions to meet the diverse needs of our guests.” “As Ally advances its exploration of Generative AI, our tech labs is excited by... [S1]",
+          "url": "https://www.langchain.com/langgraph",
+          "source_id": "S1"
+        },
+        {
+          "text": "For a comparison of the open source stack, see Frameworks, runtimes, and harnesses skill helps your coding agent choose between Deep Agents, LangGraph, and LangChain and use their current APIs. [S2]",
+          "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+          "source_id": "S2"
+        },
+        {
+          "text": "For an equivalent JS/TS library, check out LangGraph provides low-level supporting infrastructure for long-running, stateful workflow or agent: — Build agents that persist through failures and can run for extended periods, automatically resuming from exactly... [S3]",
+          "url": "https://github.com/langchain-ai/langgraph",
+          "source_id": "S3"
+        }
+      ],
+      "attempts": 1,
+      "error": "",
+      "started_at": 566.009706475,
+      "ended_at": 566.309121378
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "LangGraph: Agent Orchestration Framework for Reliable AI Agents",
+      "url": "https://www.langchain.com/langgraph",
+      "domain": "langchain.com",
+      "snippet": "Control agent workflows with LangGraph: durable execution, memory, streaming, and human-in-the-loop.",
+      "excerpt": "New: LangSmith Managed Agents. The simplest way to build and deploy persistent agents. New users can build for free through 12/31. Balance agent control with agency Design agents that reliably handle complex tasks with LangGraph, an agent runtime and low-level orchestration framework. Trusted by companies shaping the future of agents Guide, moderate, and control your agent with human-in-the-loop Prevent agents from veering off course with easy-to-add moderation and quality controls. Add human-in-the-loop checks to steer and approve agent actions. Build expressive, customizable agent workflows LangGraph’s low-level primitives provide the flexibility needed to create fully customizable agents. Design diverse control flows — single, multi-agent, hierarchical — all using one framework. See different agent architectures Persist memory for future interactions LangGraph’s built-in memory stores conversation histories and maintains context over time, enabling rich, personalized interactions across sessions. First-class streaming for better UX design Bridge user expectations and agent capabilities with native token-by-token streaming, showing agent reasoning and actions in real time. Foundation: Introduction to LangGraph Learn the basics of LangGraph in this LangChain Academy Course. You'll learn about how to leverage state, memory, human-in-the-loop, and more for your agents. Developers trust LangGraph to build reliable agents Build and ship agents fast with any model provider. Use high-level abstractions or fine-grained control as needed. “LangChain is streets ahead with what they've put forward with LangGraph. LangGraph sets the foundation for how we can build and scale AI workloads — from conversational agents, complex task automation, to custom LLM-backed experiences that 'just work'. The next chapter in building complex production-ready features with LLMs is agentic, and with LangGraph and LangSmith, LangChain delivers an out-of-the-box solution to iterate quickly, debug immediately, and scale effortlessly.” “LangGraph has been instrumental for our AI development. Its robust framework for building stateful, multi-actor applications with LLMs has transformed how we evaluate and optimize the performance of our AI guest-facing solutions. LangGraph enables granular control over the agent's thought process, which has empowered us to make data-driven and deliberate decisions to meet the diverse needs of our guests.” “As Ally advances its exploration of Generative AI, our tech labs is excited by LangGraph, the new library from LangChain, which is central to our experiments with multi-actor agentic workflows. We are committed to deepening our partnership with LangChain.” Chief Information, Data and Digital Officer How is LangGraph different from other agent frameworks? Other agentic frameworks can work for simple, generic tasks but fall short for complex tasks bespoke to a company’s needs. LangGraph provides a more expressive framework to handle companies’ unique tasks without restricting users to a single black-box cognitive architecture. Does LangGraph impact the performance of my app? LangGraph will not add any overhead to your code and is specifically designed with streaming workflows in mind. Is LangGraph open source? Is it free? Yes. LangGraph is an MIT-licensed open-source library and is free to use. What are my options if I want to deploy my agent? You can deploy your agent using , available in the LangSmith Plus and Enterprise plans. It has the following agent deployment options: Fully managed and hosted as part of LangSmith (our unified observability and evals platform). Deploy quickly, with automatic updates and zero maintenance. SaaS control plane with a self-hosted data plane. No data leaves your VPC. Provisioning and scaling is managed as a service. Deploy your agent entirely on your own infrastructure. See what your agent is really doing LangSmith, our agent engineering platform, helps developers debug every agent decision",
+      "fetch_status": "ok",
+      "fetch_error": ""
+    },
+    {
+      "id": "S2",
+      "title": "LangGraph overview - Docs by LangChain",
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "domain": "docs.langchain.com",
+      "snippet": "LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of …Read more",
+      "excerpt": "Fetch the complete documentation index at: Use this file to discover all available pages before exploring further. LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents. You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph. LangGraph focuses on orchestration capabilities such as . It does not prescribe prompts or agent architecture. Before you start, learn the building blocks agents use, especially for those integrations, but LangGraph does not require LangChain. If you want a higher-level agent loop first, use . Use LangGraph when you need explicit control over state and control flow. How LangChain products fit together : planning, subagents, filesystem tools, and context management on top of LangGraph. is the agent framework: abstractions and integrations for models, tools, and agent loops. is the orchestration runtime: durable execution, streaming, human-in-the-loop, and persistence. is the platform for tracing, evaluation, prompts, and deployment across frameworks. detects issues in LangGraph agent traces and proposes fixes. You can open a pull request with the proposed fix from the Engine tab. is the no-code agent builder for templates, integrations, and routine automation. For a comparison of the open source stack, see Frameworks, runtimes, and harnesses skill helps your coding agent choose between Deep Agents, LangGraph, and LangChain and use their current APIs. To install it, see For a full calculator agent, see the LangGraph provides the runtime primitives for stateful, long-running workflows. It does not abstract prompts or force a fixed agent architecture. Deterministic and agentic steps : Combine hand-coded nodes with model-driven nodes in one graph. : Checkpoint state and resume after failures or pauses. : Pause execution, inspect or edit state, then continue. : Short-term thread state and longer-term memory across sessions. : Stream tokens, state updates, and other events as the graph runs. Integrations, deployment, and observability LangGraph works on its own. However, you can also pair it with other LangChain products: Integrations and agent abstractions built on LangGraph. Deploy and scale stateful agents, with visual prototyping in Studio. Trace requests, evaluate outputs, and monitor deployments. Frameworks, runtimes, and harnesses Incorporate existing code and other frameworks (wrap a non-LangGraph agent for LangSmith Agent Server) to your agent of choice via MCP for real-time answers. {\"docsConfig\":{\"theme\":\"aspen\",\"$schema\":\"https://mintlify.com/docs.json\",\"name\":\"Docs by LangChain\",\"description\":\"Documentation for LangSmith, Fleet, and our open source packages.\",\"colors\":{\"primary\":\"#161F34\",\"light\":\"#7FC8FF\",\"dark\":\"#006DDD\"},\"logo\":{\"light\":\"https://mintcdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-docs-dark-blue.png?fit=max\\u0026auto=format\\u0026n=nQm-sjd_MByLhgeW\\u0026q=85\\u0026s=5babf1a1962208fd7eed942fa2432ecb\",\"dark\":\"https://mintcdn.com/langchain-5e9cc07a/nQm-sjd_MByLhgeW/images/brand/langchain-docs-light-blue.png?fit=max\\u0026auto=format\\u0026n=nQm-sjd_MByLhgeW\\u0026q=85\\u0026s=0bcd2a1f2599ed228bcedf0f535b45b1\"},\"favicon\":{\"light\":\"https://mintcdn.com/langchain-5e9cc07a/8njVp3mXF3LrAS1d/images/brand/docs-favicon.png?fit=max\\u0026auto=format\\u0026n=8njVp3mXF3LrAS1d\\u0026q=85\\u0026s=a61c2b4666f558992e1fd44750b08465\",\"dark\":\"https://mintcdn.com/langchain-5e9cc07a/8njVp3mXF3LrAS1d/images/brand/docs-favicon.png?fit=max\\u0026auto=format\\u0026n=8njVp3mXF3LrAS1d\\u0026q=85\\u0026s=a61c2b4666f558992e1fd44750b08465\"},\"appearance\":{\"default\":\"system\",\"strict\":false},\"background\":{\"color\":{\"light\":\"#FFFFFF\",\"dark\":\"#030710\"}},\"navbar\":{\"links\":[{\"icon\":\"message\",\"href\":\"https://chat.langchain.com/\",\"label\":\"Ask AI\"},{\"icon\":\"brand-github\",\"href\":\"https://github.com/langchain-ai\",\"label\":\"GitHub\"}],\"primary\":{\"type\":\"button\",\"label\":\"Try LangSmith\",\"href\":\"https://s",
+      "fetch_status": "ok",
+      "fetch_error": ""
+    },
+    {
+      "id": "S3",
+      "title": "GitHub - langchain-ai/langgraph: Build resilient agents. · GitHub",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "domain": "github.com",
+      "snippet": "LangGraph ecosystem While LangGraph can be used standalone, it also integrates seamlessly with any LangChain product, giving …Read more",
+      "excerpt": "You signed in with another tab or window. You signed out in another tab or window. You switched accounts on another tab or window. Low-level orchestration framework for building stateful agents. Trusted by companies shaping the future of agents – including Klarna, Replit, Elastic, and more – LangGraph is a low-level orchestration framework for building, managing, and deploying long-running, stateful agents. If you're looking to quickly build agents, check out — a higher-level package built on LangGraph for agents that can plan, use subagents, and leverage file systems for complex tasks. For an equivalent JS/TS library, check out LangGraph provides low-level supporting infrastructure for long-running, stateful workflow or agent: — Build agents that persist through failures and can run for extended periods, automatically resuming from exactly where they left off. — Seamlessly incorporate human oversight by inspecting and modifying agent state at any point during execution. — Create truly stateful agents with both short-term working memory for ongoing reasoning and long-term persistent memory across sessions. — Gain deep visibility into complex agent behavior with visualization tools that trace execution paths, capture state transitions, and provide detailed runtime metrics. — Deploy sophisticated agent systems confidently with scalable infrastructure designed to handle the unique challenges of stateful, long-running workflows. For developing, debugging, and deploying AI agents and LLM applications, see While LangGraph can be used standalone, it also integrates seamlessly with any LangChain product, giving developers a full suite of tools for building agents. To improve your LLM application development, pair LangGraph with: – Build agents that can plan, use subagents, and leverage file systems for complex tasks. – Provides integrations and composable components to streamline LLM application development. – Helpful for agent evals and observability. Debug poor-performing LLM app runs, evaluate agent trajectories, gain visibility in production, and improve performance over time. – Deploy and scale agents effortlessly with a purpose-built deployment platform for long-running, stateful workflows. Discover, reuse, configure, and share agents across teams – and iterate quickly with visual prototyping in – Comprehensive documentation, including conceptual overviews and guides reference.langchain.com/python/langgraph – API reference docs for LangGraph packages – Get started building with LangGraph – Chat with the LangChain documentation and get answers to your questions to connect with the community and share all of your technical questions, ideas, and feedback. – Quick, actionable code snippets for topics such as streaming, adding memory & persistence, and design patterns (e.g. branching, subgraphs, etc.). – Learn the basics of LangGraph in our free, structured course. – Hear how industry leaders use LangGraph to ship AI applications at scale. – Learn how to contribute to LangChain projects and find good first issues. – Our community guidelines and standards for participation. . The public interface draws inspiration from . LangGraph is built by LangChain Inc, the creators of LangChain, but can be used without LangChain. docs.langchain.com/oss/python/langgraph/ You can’t perform that action at this time.",
+      "fetch_status": "ok",
+      "fetch_error": ""
+    },
+    {
+      "id": "S4",
+      "title": "What is LangGraph - GeeksforGeeks",
+      "url": "https://www.geeksforgeeks.org/machine-learning/what-is-langgraph/",
+      "domain": "geeksforgeeks.org",
+      "snippet": "Apr 14, 2026 · LangGraph is an open-source framework from LangChain designed to build and manage AI agent workflows using …Read more",
+      "excerpt": "",
+      "fetch_status": "not_fetched",
+      "fetch_error": ""
+    },
+    {
+      "id": "S5",
+      "title": "LangGraph AI Agent Framework for Production Applications",
+      "url": "https://www.langchain.com/built-with-langgraph",
+      "domain": "langchain.com",
+      "snippet": "Read the customer stories from companies that choose LangGraph to build their production GenAI applications.",
+      "excerpt": "",
+      "fetch_status": "not_fetched",
+      "fetch_error": ""
+    },
+    {
+      "id": "S6",
+      "title": "CrewAI for Agents — Build CrewAI with your AI coding agent",
+      "url": "https://ai.crewai.com/",
+      "domain": "ai.crewai.com",
+      "snippet": "CrewAI is now AI-native for the agents that build with it. Skills, llms.txt, AGENTS.md, and one-command Enterprise deploy — so …",
+      "excerpt": "",
+      "fetch_status": "ok",
+      "fetch_error": ""
+    },
+    {
+      "id": "S7",
+      "title": "GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "domain": "github.com",
+      "snippet": "CrewAI is an open-source Python framework with high-level abstractions and low-level APIs for building production-ready multi-agent …",
+      "excerpt": "You signed in with another tab or window. You signed out in another tab or window. You switched accounts on another tab or window. Fast and Flexible Multi-Agent Automation Framework CrewAI is an open-source Python framework with high-level abstractions and low-level APIs for building production-ready multi-agent workflows. It gives developers autonomous agent collaboration through Crews and precise, event-driven control through Flows. : Optimize for autonomy and collaborative intelligence with role-based AI agents. : Build event-driven automations that combine precise workflow control, single LLM calls, and native support for Crews. With over 100,000 developers certified through our community courses at , CrewAI is rapidly becoming the standard for production-ready agentic automation. For organizations that need a commercial control plane around CrewAI, adds managed deployment, observability, governance, security, and enterprise support. You can try one part of the suite, the Crew Control Plane Key Features: : Monitor and track your AI agents and workflows in real-time, including metrics, logs, and traces. : A centralized platform for managing, monitoring, and scaling your AI agents and workflows. : Easily connect with existing enterprise systems, data sources, and cloud infrastructure. : Built-in robust security and compliance measures ensuring safe deployment and management. : Real-time analytics and reporting to optimize performance and decision-making. : Dedicated enterprise support to ensure uninterrupted operation and quick resolution of issues. On-premise and Cloud Deployment Options : Deploy CrewAI AMP on-premise or in the cloud, depending on your security and compliance requirements. CrewAI AMP is designed for enterprises seeking a powerful, reliable solution to transform complex business processes into efficient, intelligent automations. Connecting Your Crew to a Model Frequently Asked Questions (FAQ) Using an AI coding agent? Teach it CrewAI best practices in one command: /plugin marketplace add crewAIInc/skills /plugin install crewai-skills@crewai-plugins /reload-plugins Four skills that activate automatically when you ask relevant CrewAI questions: Scaffolding new projects, choosing between Configuring agents — role, goal, backstory, tools, LLMs, memory, guardrails Writing task descriptions, dependencies, structured output ( Cursor, Codex, Windsurf, and others ( npx skills add crewaiinc/skills — structured instructions that teach coding agents how to scaffold Flows, configure Crews, design agents and tasks, and follow CrewAI patterns. CrewAI unlocks the true potential of multi-agent automation, delivering speed, flexibility, and control through Crews of AI agents and event-driven Flows: : Designed specifically for agent orchestration, with a lightweight Python core and clean primitives for real-world automation. : Optimized for speed and minimal resource usage, enabling faster execution. Flexible Low-Level Customization : Complete freedom to customize everything from workflows and system architecture to agent behaviors, internal prompts, and execution logic. : Proven effective for simple tasks, complex workflows, and production-grade automation. : Backed by a rapidly growing community of over developers offering comprehensive support and resources. CrewAI empowers developers and teams to build intelligent automations that balance simplicity, flexibility, and production-grade control. Setup and run your first CrewAI agents by following this tutorial. Learn CrewAI through our comprehensive courses: Multi AI Agent Systems with CrewAI - Master the fundamentals of multi-agent systems Practical Multi AI Agents and Advanced Use Cases - Deep dive into advanced implementations CrewAI offers two powerful, complementary approaches that work seamlessly together to build sophisticated AI applications: : Teams of AI agents with true autonomy and agency, working together to accomplish complex tasks through role-based collaborati",
+      "fetch_status": "ok",
+      "fetch_error": ""
+    },
+    {
+      "id": "S8",
+      "title": "The open source, multi-agent platform | CrewAI",
+      "url": "https://crewai.com/open-source",
+      "domain": "crewai.com",
+      "snippet": "Why CrewAI Open Source? CrewAI is built in the open to make multi-agent systems available to all. Teams have the freedom to …",
+      "excerpt": "Loved by AI builders. Trusted by AI leaders. Used by 65% of the Fortune 500. CrewAI is built in the open to make multi-agent systems available to all. Teams have the freedom to create, orchestrate, and scale agents without barriers. Backed by more than 100,000 developers, CrewAI sets the standard for transparent, reliable, and enterprise-capable AI. CrewAI agents can now plan through long-running, complex tasks and recover automatically when errors get in the way. 100s of open-source tools out of the box CrewAI provides AI agents with hundreds of open-source tools out of the box — search the Internet, interact with websites, query vector databases, run code, and much more. With first-class support for MCP (Model Context Protocol), Custom MCP Servers, and native sandbox tools for E2B and Daytona, agents can safely execute code and call any tool you need, anywhere. Sophisticated memory-management CrewAI’s memory system is built for real production agents going beyond search-backed storage, acting as a cognitive layer that intelligently remembers, resolves contradictions, forgets intentionally, and knows when it lacks context. Updated for extreme performance, simplicity, and bleeding edge workflows. CrewAI transforms a set of AI agents into a crew of AI agents that supporting protocols such as MCP for tooling and A2A for agent collaboration and discovery Capture runtime state at every step Checkpointing is a core pillar for deploying agentic systems to production. It lets users replay from specific steps, fork workflows, and run tasks with different inputs without starting from scratch. Connect Crews with the A2A protocol Run crews, flows, tasks, tools, knowledge, memory, and LLM calls asynchronously with native async/await support. Streaming results flow back in real time from flows and crews, and async context managers make resource cleanup automatic. Write the orchestration you want — CrewAI handles the concurrency. Simply describe an AI agent's role, goal, and backstory to get started. Optionally, you can specify its LLM, enable reasoning and memory, attach tools and skills, and configure checkpointing. Set the LLM and enable reasoning, memory, or skills Specify tools, knowledge sources, and sandbox environments Be part of a global developer community Connect with like-minded developers in our forum, contribute to the open-source project on GitHub, and collaborate on exciting AI automation projects. Together, we can accelerate the development of cutting-edge AI solutions. An open-source agent framework with high-level abstractions and low-level APIs for building complex, agent-driven workflows. Build your first CrewAI Flow in minutes with orchestration, state, and an agent crew.",
+      "fetch_status": "ok",
+      "fetch_error": ""
+    },
+    {
+      "id": "S9",
+      "title": "CrewAI Documentation",
+      "url": "https://docs.crewai.com/",
+      "domain": "docs.crewai.com",
+      "snippet": "Build collaborative AI agents, crews, and flows — production ready from day one.",
+      "excerpt": "",
+      "fetch_status": "not_fetched",
+      "fetch_error": ""
+    }
+  ],
+  "duplicates_removed": [
+    {
+      "url": "https://www.langchain.com/langgraph",
+      "kept_as": "S1",
+      "found_in_task": "T3",
+      "already_from_task": "https://www.langchain.com/langgraph"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "kept_as": "S2",
+      "found_in_task": "T3",
+      "already_from_task": "https://docs.langchain.com/oss/python/langgraph/overview"
+    },
+    {
+      "url": "https://github.com/langchain-ai/langgraph",
+      "kept_as": "S3",
+      "found_in_task": "T3",
+      "already_from_task": "https://github.com/langchain-ai/langgraph"
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/machine-learning/what-is-langgraph/",
+      "kept_as": "S4",
+      "found_in_task": "T3",
+      "already_from_task": "https://www.geeksforgeeks.org/machine-learning/what-is-langgraph/"
+    },
+    {
+      "url": "https://www.langchain.com/built-with-langgraph",
+      "kept_as": "S5",
+      "found_in_task": "T3",
+      "already_from_task": "https://www.langchain.com/built-with-langgraph"
+    }
+  ],
+  "failures": [],
+  "stats": {
+    "tasks": 3,
+    "ok": 3,
+    "partial": 0,
+    "failed": 0,
+    "sources": 9,
+    "duplicates": 5,
+    "findings": 8,
+    "fetch_ok": 6,
+    "fetch_failed": 0
+  }
+}
